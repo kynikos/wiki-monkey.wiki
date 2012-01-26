@@ -1,7 +1,9 @@
 =Title=
+{{Test|ggg}}
 
 ==Title==
 
 text
 
  code
+
