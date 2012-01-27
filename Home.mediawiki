@@ -1,0 +1,1 @@
+Currently the documentation is maintained at https://wiki.archlinux.org/index.php/User:Kynikos/Wiki_Monkey
