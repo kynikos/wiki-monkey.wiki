@@ -1,4 +1,4 @@
-* getTree(string)
-* getSubCategories(string)
-* getParents(string)
-* getInfo(string)
+* getTree(base)
+* getSubCategories(parent)
+* getParents(child)
+* getInfo(name)
