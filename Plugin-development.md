@@ -1,16 +1,6 @@
-This page explains how to develop plugins for Wiki Monkey.
+This is a tutorial explaining how to develop plugins for Wiki Monkey.
 
 **WORK IN PROGRESS**
-
-`PluginTemplate1.js`
-
-```
-var PluginTemplate1 = new function () {
-    this.main = function () {
-       // put your code here
-    };
-};
-```
 
 `PluginExample1.js`
 
@@ -22,38 +12,12 @@ var PluginExample1 = new function () {
 };
 ```
 
-
-`PluginTemplate2.js`
-
-```
-var PluginTemplate2 = new function () {
-    this.main = function (arg) {
-       // put your code here
-    };
-};
-```
-
 `PluginExample2.js`
 
 ```
 var PluginExample2 = new function () {
     this.main = function (arg) {
         alert(arg);
-    };
-};
-```
-
-
-`PluginTemplate3.js`
-
-```
-var PluginTemplate3 = new function (args) {
-    this.makeUI = function () {
-        // create and return a DOM element
-    };
-
-    this.main = function (args) {
-       // put your code here
     };
 };
 ```
@@ -82,8 +46,7 @@ var PluginExample3 = new function () {
 };
 ```
 
-
-`PluginTemplate4.js`
+`PluginTemplate.js`
 
 ```
 var PluginTemplate4 = new function () {
