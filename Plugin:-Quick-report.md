@@ -12,6 +12,6 @@ The table must be initialized in the target page with 4 fields, for example:
 ```
 
 ## Interface
-The select menu lets you choose the report type (*content* or *style*)
+The select menu lets you choose the report type (*content* or *style*).
 
-The input field next to the button can be used to accompany the report with a note.
+The input field can be used to accompany the report with a note.
