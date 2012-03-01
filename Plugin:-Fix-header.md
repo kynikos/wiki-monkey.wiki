@@ -11,6 +11,6 @@ It also displays warnings for mistakes that cannot be fixed automatically, and a
 
 See [the source code](https://github.com/kynikos/wiki-monkey/blob/master/src/plugins/ArchWikiFixHeader.js) for more information.
 
-## Custom configuration
+## [[Custom configuration]]
 
-This plugin does not allow for [[custom configuration]], so you will have to pass a `null` value to the third argument in configuration arrays.
+This plugin cannot be customised, so you will have to pass a `null` value to the third argument in configuration arrays.
