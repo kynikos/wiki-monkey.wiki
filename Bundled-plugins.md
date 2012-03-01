@@ -10,7 +10,7 @@ These plugins will automate some repetitive modifications of the source text of 
 * [[Use code templates|Plugin: Use code templates]]
 * [[Expand contractions|Plugin: Expand contractions]]
 * [[Multiple line breaks|Plugin: Multiple line breaks]]
-* [[RegExp substitution|Plugin: RegExp substitution]]
+* [[RegExp substitution|Plugin: Simple replace]]
 
 ## Diff pages
 
