@@ -11,4 +11,4 @@ It also displays warnings for mistakes that cannot be fixed automatically, and a
 
 ## [[Custom configuration]]
 
-This plugin cannot be customised, so you will have to pass a `null` value to the third argument in configuration arrays.
+This plugin cannot be customised, so you will have to pass a `null` value to the third argument in the configuration array.
