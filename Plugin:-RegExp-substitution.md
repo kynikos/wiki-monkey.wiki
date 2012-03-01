@@ -11,4 +11,4 @@ This plugin is used both by the bot and in editor pages.
 
 ## [[Custom configuration]]
 
-You can install more instances of this plugin in the same page, and the third argument in configuration arrays lets you define a specific id for each instance: the format is a single-element array, with a string as a value representing the unique id.
+You can install more instances of this plugin in the same page, and the third argument in the configuration array lets you define a specific id for each instance: the format is a single-element array, with a string as a value representing the unique id.
