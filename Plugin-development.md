@@ -1,6 +1,6 @@
 This is a tutorial explaining how to develop plugins for Wiki Monkey.
 
-**WORK IN PROGRESS**
+**WORK IN PROGRESS: if you want to develop a plugin just submit a bug requesting to complete this tutorial ;) I'll be pleased to help you as soon as possible!**
 
 `PluginExample1.js`
 
