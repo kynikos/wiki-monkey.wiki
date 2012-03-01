@@ -13,4 +13,4 @@ See [the source code](https://github.com/kynikos/wiki-monkey/blob/master/src/plu
 
 ## Custom configuration
 
-This plugin does not allow for custom configuration.
+This plugin does not allow for [[custom configuration]], so you will have to pass a `null` value to the third argument in configuration arrays.
