@@ -2,4 +2,6 @@ This function replaces multiple empty lines with only one, complying with <https
 
 **Note:** *Multiple empty lines can sometimes be found inside code samples: in these cases you will have to restore them manually.*
 
-See [the source code](https://github.com/kynikos/wiki-monkey/blob/master/src/plugins/MultipleLineBreaks.js) for more information.
+## [[Custom configuration]]
+
+This plugin cannot be customised, so you will have to pass a `null` value to the third argument in configuration arrays.
