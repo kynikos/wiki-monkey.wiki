@@ -1,0 +1,7 @@
+* getTitle()
+* isSection()
+* readSource()
+* writeSource(string)
+* readSummary()
+* writeSummary(string)
+* appendToSummary(string)
