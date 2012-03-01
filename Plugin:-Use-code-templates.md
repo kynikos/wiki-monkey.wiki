@@ -4,4 +4,4 @@ This plugin tries to turn `<pre>` into `Template:bc`, and `<code>` and `<tt>` in
 
 ## [[Custom configuration]]
 
-This plugin cannot be customised, so you will have to pass a `null` value to the third argument in configuration arrays.
+This plugin cannot be customised, so you will have to pass a `null` value to the third argument in the configuration array.
