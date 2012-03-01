@@ -4,4 +4,4 @@ This function replaces multiple empty lines with only one, complying with <https
 
 ## [[Custom configuration]]
 
-This plugin cannot be customised, so you will have to pass a `null` value to the third argument in configuration arrays.
+This plugin cannot be customised, so you will have to pass a `null` value to the third argument in the configuration array.
