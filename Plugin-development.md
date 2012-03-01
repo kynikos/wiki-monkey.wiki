@@ -1,21 +1,21 @@
 This page explains how to develop plugins for Wiki Monkey.
 
-**WARNING: THIS INFORMATION IS OUT OF DATE AND A WORK IN PROGRESS!**
+**WORK IN PROGRESS**
 
-`ModuleTemplate1.js`
+`PluginTemplate1.js`
 
 ```
-var ModuleTemplate1 = new function () {
+var PluginTemplate1 = new function () {
     this.main = function () {
        // put your code here
     };
 };
 ```
 
-`ModuleExample1.js`
+`PluginExample1.js`
 
 ```
-var ModuleExample1 = new function () {
+var PluginExample1 = new function () {
     this.main = function () {
         alert("Hello World");
     };
@@ -23,20 +23,20 @@ var ModuleExample1 = new function () {
 ```
 
 
-`ModuleTemplate2.js`
+`PluginTemplate2.js`
 
 ```
-var ModuleTemplate2 = new function () {
+var PluginTemplate2 = new function () {
     this.main = function (arg) {
        // put your code here
     };
 };
 ```
 
-`ModuleExample2.js`
+`PluginExample2.js`
 
 ```
-var ModuleExample2 = new function () {
+var PluginExample2 = new function () {
     this.main = function (arg) {
         alert(arg);
     };
@@ -44,10 +44,10 @@ var ModuleExample2 = new function () {
 ```
 
 
-`ModuleTemplate3.js`
+`PluginTemplate3.js`
 
 ```
-var ModuleTemplate3 = new function (args) {
+var PluginTemplate3 = new function (args) {
     this.makeUI = function () {
         // create and return a DOM element
     };
@@ -58,10 +58,10 @@ var ModuleTemplate3 = new function (args) {
 };
 ```
 
-`ModuleExample3.js`
+`PluginExample3.js`
 
 ```
-var ModuleExample3 = new function () {
+var PluginExample3 = new function () {
     this.makeUI = function (args) {
         id = args[0];
 
@@ -83,10 +83,10 @@ var ModuleExample3 = new function () {
 ```
 
 
-`ModuleTemplate4.js`
+`PluginTemplate4.js`
 
 ```
-var ModuleTemplate4 = new function () {
+var PluginTemplate4 = new function () {
     var privateVariable = null;
 
     var privateFunction = function (args) {
