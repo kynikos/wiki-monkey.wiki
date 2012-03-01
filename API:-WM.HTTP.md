@@ -1,0 +1,5 @@
+* sendGetAsyncRequest(url, cfunc)
+* sendGetSyncRequest(url)
+* sendPostAsyncRequest(url, cfunc, string, header, headervalue)
+* sendPostSyncRequest(url, string, header, headervalue)
+* getResponseText(id)
