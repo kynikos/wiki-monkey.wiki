@@ -1,117 +1,41 @@
-**WARNING: THIS INFORMATION IS OUT OF DATE AND A WORK IN PROGRESS!**
+There are two methods for creating a custom configuration script:
 
-1. Open Firefox's *Add-ons manager &rarr; User Scripts*.
-1. Click on Wiki Monkey's *Edit* button (if it is the first time you are doing this it will ask you to choose a text editor).
-1. Add the plugin with a `@require` tag in the header of the main script, as shown in the example below; for local files use the `file` protocol, for remote files use `https`.
-1. Add the plugin to `WM.main()`, which requires two arguments: the first one is used for editor pages, the second one is used for diff pages. Each of these arguments is a 3-dimensional array with the following structure:
- * Level 1: this level separates the various rows of buttons that will be created.
- * Level 2: this level separates the various functions in a row. When using the shortcut buttons, the modules in each row are executed in the order they are added here.
- * Level 3: this level is where the module is actually installed: its first element is the module namespace, as a string; the second element is the label displayed on the button; the third element is passed as the argument for the module's `main` and `makeUI` methods.
-1. Save and exit the editor.
-1. The newly-added plugin will work at the next page reload.
+1. **Editing the currently-installed configuration:** open Firefox's *Add-ons manager &rarr; User Scripts*, then click on Wiki Monkey's *Edit* button (if it is the first time you are doing this it will ask you to choose a text editor): you will be shown the currently-installed configuration file. After following the *Configuration structure* section save the file and the custom configuration will be available at the next page reload.
+2. **Creating a new configuration script:** just save one of the [[default configuration scripts|Getting started#Installation]] on your pc and open it in a text editor. After following the *Configuration structure* section save the file and install it as a new Scriptish script; you can even upload it to a server and install it like the default configurations.
 
-`WikiMonkey.user.js`
+## Configuration structure
 
-```
-// ==UserScript==
+Wiki Monkey's configuration files are actually Scriptish's scripts, so they must start with the standard Scriptish header, whose meta keys are described in <https://github.com/scriptish/scriptish/wiki/Manual:-Metadata-Block>.
 
-...
+If you are going to add a custom plugin, you will have to add it `@require` tags; for local files use the `file` protocol, for remote files use `https`.
 
-// @require file:///home/user/path/to/ModuleExample1.js
-// ==/UserScript==
+Once you are done with the header, you have to edit the JavaScript part below: as you can see it is made of a series of calls to some functions in the `WM.UI` module, that configure the user interface, and finally there is the call to `WM.main()` which actually starts Wiki Monkey. You just have to modify the argument of one or more `WM.UI` functions: these can be distinguished in groups according to the format required by their argument.
 
-WM.main(
-    [
-        [
-            ["ModuleExample1", "Button example 1", null]
-        ]
-    ],
-    [
-        []
-    ]
-);
-```
+### Formats
 
+#### "Grid" format
 
-`WikiMonkey.user.js`
+* `WM.UI.setEditor(arg)`: defines the plugins that will be installed in editor pages.
+* `WM.UI.setDiff(arg)`: defines the plugins that will be installed in diff pages.
+* `WM.UI.setSpecial(arg)`: defines the plugins that will be installed in *Special:SpecialPages*.
 
-```
-// ==UserScript==
+`arg` is an array that defines how the plugins will be displayed in the "button grid" of Wiki Monkey's interface: each element of this array is another array that defines a "row" in the grid.
 
-...
+Each "row" array contains a series of arrays, each of which defines the configuration of a specific plugin.
 
-// @require file:///home/user/path/to/ModuleExample2.js
-// ==/UserScript==
+Each "configuration" array is structured as defined further below in the page.
 
-WM.main(
-    [
-        [
-            ["ModuleExample2", "Button example 2", "Hello World"]
-        ]
-    ],
-    [
-        []
-    ]
-);
-```
+#### "Bot" format
 
+* `WM.UI.setWhatLinksHere(arg)`: defines the plugins that will be installed in *Special:WhatLinksHere* pages.
 
-`WikiMonkey.user.js`
+`arg` is an array that defines the plugins that will be available in Wiki Monkey's bot interface: each element of this array is another array that defines the configuration of a specific plugin.
 
-```
-// ==UserScript==
+Each "configuration" array is structured as defined in the next section.
 
-...
+### Configuration arrays
 
-// @require file:///home/user/path/to/ModuleExample3.js
-// ==/UserScript==
+The first element of a configuration array is the plugin name; the second element is the label that will be displayed on the button in a "grid" interface or on the plugin selector in a "bot" interface; the third element is passed as the argument for the plugin's main methods.
 
-WM.main(
-    [
-        [
-            ["ModuleExample3", "Button example 3", ["ExampleID", "Hello World"]]
-        ]
-    ],
-    [
-        []
-    ]
-);
-```
-
-
-`WikiMonkey.user.js`
-
-```
-// ==UserScript==
-
-...
-
-// @require file:///home/user/path/to/ModuleExample5.js
-// @require file:///home/user/path/to/ModuleExample6.js
-// @require file:///home/user/path/to/ModuleExample7.js
-// @require file:///home/user/path/to/ModuleExample8.js
-// ==/UserScript==
-
-WM.main(
-    [
-        [
-            ["ModuleExample5", "Button example 5", ["ExampleID5", "Hello World 5"]],
-            ["ModuleExample6", "Button example 6", ["ExampleID6", "Hello World 6"]]
-        ],
-        [
-            ["ModuleExample7", "Button example 7", ["ExampleID7", "Hello World 7"]],
-            ["ModuleExample8", "Button example 8", ["ExampleID8", "Hello World 8"]]
-        ]
-    ],
-    [
-        [
-            ["ModuleExample9", "Button example 9", ["ExampleID9", "Hello World 9"]],
-            ["ModuleExample10", "Button example 10", ["ExampleID10", "Hello World 10"]]
-        ],
-        [
-            ["ModuleExample11", "Button example 11", ["ExampleID11", "Hello World 11"]],
-            ["ModuleExample12", "Button example 12", ["ExampleID12", "Hello World 12"]]
-        ]
-    ]
-);
-```
+* See [[Bundled plugins]] for descriptions of each plugin's required arguments to be passed as the third element of the configuration array.
+* See [[Plugin development]] for more information about the plugin's main methods.
