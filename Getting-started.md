@@ -22,3 +22,9 @@ Otherwise [[create your own configuration|Custom configuration]].
 Open Firefox's *Add-ons Manager* (*Tools -> Add-ons*), select *User Scripts*, right-click on Wiki Monkey and choose *Find Updates*.
 
 If you want to enable **automatic updates**, choose *Show More Information* instead, then set *Automatic Updates* to *On*.
+
+## Usage
+
+Wiki Monkey's functions are provided by plugins whose interfaces can be accessed within some particular pages in the wiki.
+
+See [[Bundled plugins]] for more information.
