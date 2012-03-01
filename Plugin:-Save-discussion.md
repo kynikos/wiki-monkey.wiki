@@ -8,3 +8,10 @@ The table must be initialized in the target page with 2 fields, for example:
 !Timestamp
 |}
 ```
+
+## [[Custom configuration]]
+
+You need to pass a 2-element array as the third argument in the configuration array:
+
+1. the first element is the name of the article where there is the discussions table
+2. the second element is the edit summary that will be submitted when saving the page
