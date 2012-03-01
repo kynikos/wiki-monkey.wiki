@@ -1,3 +1,3 @@
-* getURIParameter(string)
+* getURIParameter(name)
 * getBaseURL()
-* getLongTextNode(DOMelement)
+* getLongTextNode(element)
