@@ -1,0 +1,5 @@
+* callAPIGet(params)
+* callAPIPost(params)
+* getUserInfo()
+* getUserName()
+* isUserBot()
