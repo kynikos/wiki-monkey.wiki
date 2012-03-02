@@ -7,7 +7,7 @@ There are two methods for creating a custom configuration script:
 
 Wiki Monkey's configuration files are actually Scriptish's scripts, so they must start with the standard Scriptish header, whose meta keys are described in <https://github.com/scriptish/scriptish/wiki/Manual:-Metadata-Block>.
 
-If you are going to add a custom plugin, you will have to add it `@require` tags; for local files use the `file` protocol, for remote files use `https`.
+If you are going to add a custom plugins, you will have to add them with `@require` tags; for local files use the `file` protocol, for remote files use `https`.
 
 Once you are done with the header, you have to edit the JavaScript part below: as you can see it is made of a series of calls to some functions in the `WM.UI` module, that configure the user interface, and finally there is the call to `WM.main()` which actually starts Wiki Monkey. You just have to modify the argument of one or more `WM.UI` functions: these can be distinguished in groups according to the format required by their argument.
 
