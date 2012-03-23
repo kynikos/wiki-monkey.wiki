@@ -7,6 +7,7 @@ These plugins will automate some repetitive modifications of the source text of 
 **Warning: Always preview and verify the correctness of the edited text before saving the page. Also examine the messages in the log at the bottom of Wiki Monkey's interface.**
 
 * [[Fix header|Plugin: Fix header]]
+* [[Fix headings|Plugin: Fix headings]]
 * [[Use code templates|Plugin: Use code templates]]
 * [[Expand contractions|Plugin: Expand contractions]]
 * [[Multiple line breaks|Plugin: Multiple line breaks]]
@@ -21,7 +22,11 @@ These plugins base their actions on diff pages.
 
 ## List pages
 
-These plugins are used by Wiki Monkey's bot, which executes their functions automatically on lists of pages (currently only *Special:WhatLinksHere* pages).
+These plugins are used by Wiki Monkey's bot, which executes their functions automatically on lists of pages. Currently it supports:
+
+* *Category* pages
+* *Special:WhatLinksHere* pages
+* *Special:LinkSearch*
 
 Read [[this page|Bot interface]] for a description of Wiki Monkey's bot interface.
 
