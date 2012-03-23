@@ -4,8 +4,8 @@ This plugin tries to recognize and reorder the elements in the header of the art
 
 * MediaWiki magic words
 * categories
-* `Template:i18n`
 * interlanguage links
+* `Template:i18n`
 
 It also displays warnings for mistakes that cannot be fixed automatically, and adds `Template:i18n` if it is not present.
 
