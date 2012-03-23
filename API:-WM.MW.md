@@ -1,5 +1,7 @@
+* getArticlesBaseUrl()
 * callAPIGet(params)
 * callAPIPost(params)
 * getUserInfo()
+* isLoggedIn()
 * getUserName()
 * isUserBot()
