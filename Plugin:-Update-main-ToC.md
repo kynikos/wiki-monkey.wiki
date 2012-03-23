@@ -12,7 +12,11 @@ You can choose the Table of Contents you want to update from the select menu.
 
 You need to pass a 2-element array as the third argument in the configuration array:
 
-1. the first element is an object literal whose keys are the names of various Table of Contents pages and whose values are 2-element arrays:
- 1. the first sub-element is the title of the associated root category
- 2. the second sub-element is the tag of the language to be used in the messages in the table (for example the "also in" variants): currently only "en", "fr" and "it" are available
+1. the first element is an object literal whose keys are the names of various Table of Contents pages and whose values are in turn object literals, whose values are:
+ * *root*: the title of the associated root category
+ * *alsoIn*: the translation of "also in" for the language
+ * *indentType*: the character to be used for indenting the entries; usually one of "*", "#" or ":"
+ * *replace*: an array for replacing the alternative text of category links; its values are the pattern of the regular expression, the flags of the regular expression and the new string
+ * *keepAltName*: boolean, if there is already a link to a particular category, preserve its alternative name
+ * *showIndices*: boolean, use hardcoded indices and sub-indices
 2. the second element is the edit summary that will be submitted when saving the page
