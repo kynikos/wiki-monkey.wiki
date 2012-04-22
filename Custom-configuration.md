@@ -30,6 +30,7 @@ Each "configuration" array is structured as defined further below in the page.
 * `WM.UI.setCategory(arg)`: defines the plugins that will be installed in *Category* pages.
 * `WM.UI.setWhatLinksHere(arg)`: defines the plugins that will be installed in *Special:WhatLinksHere* pages.
 * `WM.UI.setLinkSearch(arg)`: defines the plugins that will be installed in *Special:LinkSearch*.
+* `WM.UI.setSpecialList(arg)`; defines the plugins that will be installed in list pages under *Special:SpecialPages*.
 
 `arg` is an array that defines the plugins that will be available in Wiki Monkey's bot interface: each element of this array is another array that defines the configuration of a specific plugin.
 
