@@ -1,3 +1,4 @@
+* getNamespaceId()
 * getCategoryLanguages()
 * isCategoryLanguag(lang)
 * getI18nLanguages()
