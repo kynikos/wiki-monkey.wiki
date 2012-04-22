@@ -1,10 +1,13 @@
+## Preparation
+
+### Firefox
+Make sure you have installed **either** the [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) add-on (recommended) **or** the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) add-on.
+
+### Chromium
+Make sure you have installed the [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension. Even though Chromium has native support for user scripts, this has some limitations, and Tampermonkey is necessary in order to support Wiki Monkey's features.
+
 ## Installation
-
-Make sure you have installed [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) for Mozilla Firefox.
-
-**Note:** *Google Chrome/Chromium users can try [Tampermonkey](http://code.google.com/p/tampermonkey/), but Wiki Monkey is not tested against it and does not currently support it.*
-
-Now just click on the link of one of the following Wiki Monkey configurations and Firefox should ask you to install it:
+Now just click on the link of **one** of the following Wiki Monkey configurations and your browser should ask you to install it:
 
 * [Editor](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-editor.user.js): provides only manual-editing aid functions in editor pages
 * [Bot](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-bot.user.js): Editor + automatic operations on list pages
@@ -21,13 +24,30 @@ Now just click on the link of one of the following Wiki Monkey configurations an
 
 Otherwise [[create your own configuration|Custom configuration]].
 
-**Warning: although it is possible to keep multiple configurations of Wiki Monkey installed together, make sure to enable only one at a time.**
+**Warning: although it is possible to keep multiple configurations of Wiki Monkey installed together, make sure to enable only **one** at a time.**
+
+**Note**: Chromium will first ask you whether you want to install the script with the native support or through Tampermonkey: of course you need to choose the Tampermonkey option.
 
 ## Updates
 
+### Scriptish (Firefox)
 Open Firefox's *Add-ons Manager* (*Tools -> Add-ons*), select *User Scripts*, right-click on Wiki Monkey and choose *Find Updates*.
 
 If you want to enable **automatic updates**, choose *Show More Information* instead, then set *Automatic Updates* to *On*.
+
+Scriptish's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
+
+### Greasemonkey (Firefox)
+**Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug here.
+
+Greasemonkey should enable automatic updates by default, you can check opening Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting *User Scripts*, right-clicking on *Wiki Monkey* and verifying *Automatic check for updates* is ticked.
+
+Greasemonkey's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
+
+### Tampermonkey (Chromium)
+**Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug here.
+
+Tampermonkey should enable automatic updates by default, you can check opening *Tools -> Extensions*, selecting Tampermonkey's options, selecting the *Settings* tab and verifying the settings for *Check Interval* in the *Script Update* section.
 
 ## Usage
 
