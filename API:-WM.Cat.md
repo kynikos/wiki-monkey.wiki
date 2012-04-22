@@ -1,4 +1,5 @@
 * getTree(base)
 * getSubCategories(parent)
+* getAllMembers(parent)
 * getParents(child)
 * getInfo(name)
