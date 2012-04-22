@@ -9,11 +9,13 @@ Now just click on the link of one of the following Wiki Monkey configurations an
 * [Editor](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-editor.user.js): provides only manual-editing aid functions in editor pages
 * [Bot](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-bot.user.js): Editor + automatic operations on list pages
 * [ArchWiki-Editor](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikieditor.user.js): Editor + specific tools for [wiki.archlinux.org](https://wiki.archlinux.org/)
-* [ArchWiki-Patrol](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrol.user.js): ArchWiki-Editor + quick-report functions in diff pages
+* [ArchWiki-Patrol-Lite](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrollite.user.js): provides a quick-report function in diff pages
+* [ArchWiki-Patrol](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrol.user.js): ArchWiki-Editor + ArchWiki-Patrol-Lite
 * [ArchWiki-Bot](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikibot.user.js): Bot + specific tools for [wiki.archlinux.org](https://wiki.archlinux.org/)
 * [Dev-Editor](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-editor.user.js): latest Editor development release (unstable)
 * [Dev-Bot](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-bot.user.js): latest Bot development release (unstable)
 * [Dev-ArchWiki-Editor](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-archwikieditor.user.js): latest ArchWiki-Editor development release (unstable)
+* [Dev-ArchWiki-Patrol-Lite](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-archwikipatrollite.user.js): latest ArchWiki-Patrol-Lite development release (unstable)
 * [Dev-ArchWiki-Patrol](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-archwikipatrol.user.js): latest ArchWiki-Patrol development release (unstable)
 * [Dev-ArchWiki-Bot](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-archwikibot.user.js): latest ArchWiki-Bot development release (unstable)
 
