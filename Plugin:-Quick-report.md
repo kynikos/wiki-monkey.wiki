@@ -1,4 +1,4 @@
-This plugin can be useful to Recent Changes patrollers, and adds a quick report to a properly-initialized table in the page specified in the plugin's configuration (by default `User:USERNAME/RC_Patrol` where `USERNAME` is your user name).
+This plugin can be useful to Recent Changes patrollers, and adds a quick report to a properly-initialized table in the page specified in the plugin's configuration (by default `ArchWiki:Reports`).
 
 The table must be initialized in the target page with 4 fields, for example:
 
