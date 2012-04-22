@@ -18,7 +18,6 @@ These plugins will automate some repetitive modifications of the source text of 
 These plugins base their actions on diff pages.
 
 * [[Quick report|Plugin: Quick report]]
-* [[Save discussion|Plugin: Save discussion]]
 
 ## List pages
 
@@ -27,6 +26,7 @@ These plugins are used by Wiki Monkey's bot, which executes their functions auto
 * *Category* pages
 * *Special:WhatLinksHere* pages
 * *Special:LinkSearch*
+* other list pages under *Special:SpecialPages*
 
 Read [[this page|Bot interface]] for a description of Wiki Monkey's bot interface.
 
