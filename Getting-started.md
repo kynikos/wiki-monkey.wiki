@@ -24,7 +24,7 @@ Now just click on the link of **one** of the following Wiki Monkey configuration
 
 Otherwise [[create your own configuration|Custom configuration]].
 
-**Warning: although it is possible to keep multiple configurations of Wiki Monkey installed together, make sure to enable only **one** at a time.**
+**Warning: although it is possible to keep multiple configurations of Wiki Monkey installed together, make sure to enable only one at a time.**
 
 **Note**: Chromium will first ask you whether you want to install the script with the native support or through Tampermonkey: of course you need to choose the Tampermonkey option.
 
