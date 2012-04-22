@@ -4,7 +4,7 @@
 Make sure you have installed **either** the [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) add-on (recommended) **or** the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) add-on.
 
 ### Chromium
-Make sure you have installed the [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension. Even though Chromium has native support for user scripts, this has some limitations, and Tampermonkey is necessary in order to support Wiki Monkey's features.
+Make sure you have installed the [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension. Even though Chromium has native support for user scripts, this has [some limitations](http://www.chromium.org/developers/design-documents/user-scripts), and Tampermonkey is necessary in order to support Wiki Monkey's features.
 
 ## Installation
 Now just click on the link of **one** of the following Wiki Monkey configurations and your browser should ask you to install it:
@@ -38,14 +38,14 @@ If you want to enable **automatic updates**, choose *Show More Information* inst
 Scriptish's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
 
 ### Greasemonkey (Firefox)
-**Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug here.
+**Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug [here](https://github.com/kynikos/wiki-monkey/issues).
 
 Greasemonkey should enable automatic updates by default, you can check opening Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting *User Scripts*, right-clicking on *Wiki Monkey* and verifying *Automatic check for updates* is ticked.
 
 Greasemonkey's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
 
 ### Tampermonkey (Chromium)
-**Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug here.
+**Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug [here](https://github.com/kynikos/wiki-monkey/issues).
 
 Tampermonkey should enable automatic updates by default, you can check opening *Tools -> Extensions*, selecting Tampermonkey's options, selecting the *Settings* tab and verifying the settings for *Check Interval* in the *Script Update* section.
 
