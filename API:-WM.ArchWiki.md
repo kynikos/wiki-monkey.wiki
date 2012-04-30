@@ -7,7 +7,5 @@
 * isInterwikiLanguage(lang)
 * getAliveInterwikiLanguages()
 * isAliveInterwikiLanguage(lang)
-* getUnusedInterwikiLanguages()
-* isUnusedInterwikiLanguage(lang)
 * getDeadInterwikiLanguages()
 * isDeadInterwikiLanguage(lang)
