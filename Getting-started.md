@@ -45,8 +45,6 @@ Greasemonkey should enable automatic updates by default, you can check opening F
 Greasemonkey's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
 
 ### Tampermonkey (Chromium)
-**Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug [here](https://github.com/kynikos/wiki-monkey/issues).
-
 Tampermonkey should enable automatic updates by default, you can check opening *Tools -> Extensions*, selecting Tampermonkey's options, selecting the *Settings* tab and verifying the settings for *Check Interval* in the *Script Update* section.
 
 ## Usage
