@@ -1,51 +1,105 @@
-## Preparation
+## Installation
 
 ### Firefox
 Make sure you have installed **either** the [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) add-on (recommended) **or** the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) add-on.
 
+Now just click on the link of **one** of the following Wiki Monkey configurations and your browser should ask you to install it.
+
+**TODO**
+
 ### Chromium
 Make sure you have installed the [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension. Even though Chromium has native support for user scripts, this has [some limitations](http://www.chromium.org/developers/design-documents/user-scripts), and Tampermonkey is necessary in order to support Wiki Monkey's features.
 
-## Installation
-Now just click on the link of **one** of the following Wiki Monkey configurations and your browser should ask you to install it:
+**Note**: Chromium will first ask you whether you want to install the script with the native support or through Tampermonkey: of course you need to choose the Tampermonkey option.
 
-* [Editor](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-editor.user.js): provides only manual-editing aid functions in editor pages
-* [Bot](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-bot.user.js): Editor + automatic operations on list pages
-* [ArchWiki-Editor](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikieditor.user.js): Editor + specific tools for [wiki.archlinux.org](https://wiki.archlinux.org/)
-* [ArchWiki-Patrol-Lite](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrollite.user.js): provides a quick-report function in diff pages of [wiki.archlinux.org](https://wiki.archlinux.org/)
-* [ArchWiki-Patrol](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrol.user.js): ArchWiki-Editor + ArchWiki-Patrol-Lite
-* [ArchWiki-Bot](https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikibot.user.js): Bot + specific tools for [wiki.archlinux.org](https://wiki.archlinux.org/)
-* [Dev-Editor](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-editor.user.js): latest Editor development release (unstable)
-* [Dev-Bot](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-bot.user.js): latest Bot development release (unstable)
-* [Dev-ArchWiki-Editor](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-archwikieditor.user.js): latest ArchWiki-Editor development release (unstable)
-* [Dev-ArchWiki-Patrol-Lite](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-archwikipatrollite.user.js): latest ArchWiki-Patrol-Lite development release (unstable)
-* [Dev-ArchWiki-Patrol](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-archwikipatrol.user.js): latest ArchWiki-Patrol development release (unstable)
-* [Dev-ArchWiki-Bot](https://raw.github.com/kynikos/wiki-monkey/development/src/configurations/WikiMonkey-archwikibot.user.js): latest ArchWiki-Bot development release (unstable)
+**TODO**
 
-Otherwise [[create your own configuration|Custom configuration]].
+### Opera
+**TODO**
+
+## Configurations table
+This is the table with the predefined configurations: read the section above for instructions on which link you must choose.
 
 **Warning: although it is possible to keep multiple configurations of Wiki Monkey installed together, make sure to enable only one at a time.**
 
-**Note**: Chromium will first ask you whether you want to install the script with the native support or through Tampermonkey: of course you need to choose the Tampermonkey option.
+<table>
+<tr>
+<th>Name</th>
+<th>Description</th>
+<th>Scriptish/Greasemonkey/Tampermonkey</th>
+<th>Chromium native</th>
+<th>Opera</th>
+</tr>
+<tr>
+<td>Editor</td>
+<td>Provides only manual-editing aid functions in editor pages</td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-editor.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-editor-chromium.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-editor-opera.user.js">download</a></td>
+</tr>
+<tr>
+<td>Bot</td>
+<td>Editor + automatic operations on list pages</td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-bot.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-bot-chromium.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-bot-opera.user.js">download</a></td>
+</tr>
+<tr>
+<td>ArchWiki-Editor</td>
+<td>Editor + specific tools for <a href="https://wiki.archlinux.org/">wiki.archlinux.org</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikieditor.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikieditor-chromium.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikieditor-opera.user.js">download</a></td>
+</tr>
+<tr>
+<td>ArchWiki-Patrol-Lite</td>
+<td>Provides a quick-report function in diff pages of <a href="https://wiki.archlinux.org/">wiki.archlinux.org</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrollite.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikipatrollite-chromium.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikipatrollite-opera.user.js">download</a></td>
+</tr>
+<tr>
+<td>ArchWiki-Patrol</td>
+<td>ArchWiki-Editor + ArchWiki-Patrol-Lite</td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrol.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikipatrol-chromium.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikipatrol-opera.user.js">download</a></td>
+</tr>
+<tr>
+<td>ArchWiki-Bot</td>
+<td>Bot + specific tools for <a href="https://wiki.archlinux.org/">wiki.archlinux.org</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikibot.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikibot-chromium.user.js">install</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikibot-opera.user.js">download</a></td>
+</tr>
+</table>
+
+Alternatively, you can [[create your own configuration|Custom configuration]].
 
 ## Updates
 
-### Scriptish (Firefox)
+### Firefox (Scriptish)
 Open Firefox's *Add-ons Manager* (*Tools -> Add-ons*), select *User Scripts*, right-click on Wiki Monkey and choose *Find Updates*.
 
 If you want to enable **automatic updates**, choose *Show More Information* instead, then set *Automatic Updates* to *On*.
 
 Scriptish's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
 
-### Greasemonkey (Firefox)
+### Firefox (Greasemonkey)
 **Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug [here](https://github.com/kynikos/wiki-monkey/issues).
 
 Greasemonkey should enable automatic updates by default, you can check opening Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting *User Scripts*, right-clicking on *Wiki Monkey* and verifying *Automatic check for updates* is ticked.
 
 Greasemonkey's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
 
-### Tampermonkey (Chromium)
+### Chromium (Tampermonkey)
 Tampermonkey should enable automatic updates by default, you can check opening *Tools -> Extensions*, selecting Tampermonkey's options, selecting the *Settings* tab and verifying the settings for *Check Interval* in the *Script Update* section.
+
+### Chromium (native)
+Chromium's native support for user scripts is rather limited and should not be able to update Wiki Monkey. If you want automatic or semi-automatic updates, it is recommended to use Tampermonkey as described in the Installation section.
+
+### Opera (native)
+Due to how user scripts are installed in Opera, there is currently no way to have automatic or semi-automatic updates, you will have to check periodically and reinstall the script when a new version is released.
 
 ## Usage
 
