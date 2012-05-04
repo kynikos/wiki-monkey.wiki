@@ -23,8 +23,8 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
  Just click on the link of **one** of the Wiki Monkey configurations from the "Chromium native" column in the Configurations table further below and your browser should ask you to install it.
 
 ### Opera
-* For Mac, go to: *Opera menu > Preferences > Advanced > Content > JavaScript options*
 * For UNIX and Windows, go to: *Opera menu > Settings > Preferences > Advanced > Content > JavaScript options*
+* For Mac, go to: *Opera menu > Preferences > Advanced > Content > JavaScript options*
 
 In the *User JavaScript folder* field, select the directory where you will install user scripts.
 
