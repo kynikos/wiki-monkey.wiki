@@ -1,6 +1,6 @@
 There are two methods for creating a custom configuration script:
 
-1. **Editing the currently-installed configuration:** open Firefox's *Add-ons manager &rarr; User Scripts*, then click on Wiki Monkey's *Edit* button (if it is the first time you are doing this it will ask you to choose a text editor): you will be shown the currently-installed configuration file. After following the *Configuration structure* section save the file and the custom configuration will be available at the next page reload.
+1. **Editing the currently-installed configuration:** open the currently-installed configuration file, for example in Firefox go to *Add-ons manager &rarr; User Scripts*, then click on Wiki Monkey's *Edit* button (if it is the first time you are doing this it will ask you to choose a text editor): you will be shown the currently-installed configuration file. After following the *Configuration structure* section save the file and the custom configuration will be available at the next page reload.
 2. **Creating a new configuration script:** just save one of the [[default configuration scripts|Getting started#Installation]] on your pc and open it in a text editor. After following the *Configuration structure* section save the file and install it as a new Scriptish script; you can even upload it to a server and install it like the default configurations.
 
 ## Configuration structure
