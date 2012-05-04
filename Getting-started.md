@@ -33,7 +33,7 @@ Now download **one** of the Wiki Monkey configurations from the "Opera" column i
 **Note:** By default, Opera disables user scripts on pages accessed using the HTTPS protocol. If you want to run Wiki Monkey on such pages you will need to enable the [User Javascript on HTTPS](opera:config#UserPrefs|UserJavaScriptonHTTPS) setting in opera:config. In this case you will be prompted to allow the execution of Wiki Monkey the first time you access a secure page in each browsing session.
 
 ### Other browsers
-It should be possible to install Wiki Monkey in other browsers in ways similar to one of the browsers above. If your browser only supports raw javascript files, installing **one** of the Wiki Monkey configurations from the "standalone" column in the Configurations table further below may work.
+It should be possible to install Wiki Monkey in other browsers in ways similar to one of the browsers above. If your browser only supports raw JavaScript files, installing **one** of the Wiki Monkey configurations from the "standalone" column in the Configurations table further below may work.
 
 ## Configurations table
 This is the table with the predefined configurations: read the section above for instructions on which link you must choose.
