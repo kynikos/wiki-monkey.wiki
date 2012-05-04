@@ -23,7 +23,17 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
  Just click on the link of **one** of the Wiki Monkey configurations from the "Chromium native" column in the Configurations table further below and your browser should ask you to install it.
 
 ### Opera
-**TODO**
+* For Mac, go to: *Opera menu > Preferences > Advanced > Content > JavaScript options*
+* For UNIX and Windows, go to: *Opera menu > Settings > Preferences > Advanced > Content > JavaScript options*
+
+In the *User JavaScript folder* field, select the directory where you will install user scripts.
+
+Now download **one** of the Wiki Monkey configurations from the "Opera" column in the Configurations table further below and save it in the folder you've chosen earlier.
+
+**Note:** By default, Opera disables user scripts on pages accessed using the HTTPS protocol. If you want to run Wiki Monkey on such pages you will need to enable the [User Javascript on HTTPS](opera:config#UserPrefs|UserJavaScriptonHTTPS) setting in opera:config. In this case you will be prompted to allow the execution of Wiki Monkey the first time you access a secure page in each browsing session.
+
+### Other browsers
+It should be possible to install Wiki Monkey in other browsers in ways similar to one of the browsers above. If your browser only supports raw javascript files, installing **one** of the Wiki Monkey configurations from the "standalone" column in the Configurations table further below may work.
 
 ## Configurations table
 This is the table with the predefined configurations: read the section above for instructions on which link you must choose.
