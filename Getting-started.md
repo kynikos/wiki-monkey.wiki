@@ -20,7 +20,7 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 
  Just click on the link of **one** of the Wiki Monkey configurations from the "Chromium native" column in the Configurations table further below and your browser should ask you to install it.
 
-**Note**: installing Wiki Monkey without Tampermonkey is **not** recommended since Chromium's native support is still [limited](http://www.chromium.org/developers/design-documents/user-scripts) and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
+ **Note**: installing Wiki Monkey without Tampermonkey is **not** recommended since Chromium's native support is still [limited](http://www.chromium.org/developers/design-documents/user-scripts) and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
 
 ### Opera
 * For UNIX and Windows, go to: *Opera menu > Settings > Preferences > Advanced > Content > JavaScript options*
