@@ -1,1 +1,1 @@
-* getURIParameter(name)
+Currently the core does not have functions useful to plugins.
