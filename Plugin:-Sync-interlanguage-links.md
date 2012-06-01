@@ -1,5 +1,7 @@
 Synchronize the interlanguage links of an article with those of the pages linked by the current interlanguage links. 
 
+**Note**: if configured to use interlanguage links that point to external domains (see "Custom configuration" below), thus requiring cross-origin requests, this plugin will work only with the Scriptish/Greasemonkey/Tampermonkey configurations.
+
 This plugin is used both by the bot and in editor pages.
 
 ## [[Custom configuration]]
