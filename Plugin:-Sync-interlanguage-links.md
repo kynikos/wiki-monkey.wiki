@@ -6,5 +6,5 @@ This plugin is used both by the bot and in editor pages.
 
 You need to pass a 2-element array as the third argument in the configuration array:
 
-1. the first element is a function that takes the title as an input and must return the language tag of the current page;
+1. the first element is a function that takes the title as an input and must return the language tag associated to it;
 2. the second element is an array with a white-list of the language tags that will be actually processed; all the others, if present, will be ignored.
