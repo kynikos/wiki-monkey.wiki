@@ -8,8 +8,6 @@ Now just click on the link of **one** of the Wiki Monkey configurations from the
 ### Chromium
 Wiki Monkey can be installed in two ways: either using Tampermonkey or exploiting Chromium's native support for user scripts.
 
-**Note**: installing Wiki Monkey without Tampermonkey is **not** recommended since Chromium's native support is still [limited](http://www.chromium.org/developers/design-documents/user-scripts) and some features may not work correctly, as is the case of updates.
-
 * **Tampermonkey (recommended)**
 
  Make sure you have installed the [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension.
@@ -21,6 +19,8 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 * **Native support**
 
  Just click on the link of **one** of the Wiki Monkey configurations from the "Chromium native" column in the Configurations table further below and your browser should ask you to install it.
+
+**Note**: installing Wiki Monkey without Tampermonkey is **not** recommended since Chromium's native support is still [limited](http://www.chromium.org/developers/design-documents/user-scripts) and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
 
 ### Opera
 * For UNIX and Windows, go to: *Opera menu > Settings > Preferences > Advanced > Content > JavaScript options*
@@ -55,7 +55,7 @@ This is the table with the predefined configurations: read the section above for
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-editor.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-editor-chromium.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-editor-opera.user.js">download</a></td>
-<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-editor-standalone.user.js">download</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-editor-standalone.js">download</a></td>
 </tr>
 <tr>
 <td>Bot</td>
@@ -63,7 +63,7 @@ This is the table with the predefined configurations: read the section above for
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-bot.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-bot-chromium.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-bot-opera.user.js">download</a></td>
-<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-bot-standalone.user.js">download</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-bot-standalone.js">download</a></td>
 </tr>
 <tr>
 <td>ArchWiki-Editor</td>
@@ -71,7 +71,7 @@ This is the table with the predefined configurations: read the section above for
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikieditor.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikieditor-chromium.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikieditor-opera.user.js">download</a></td>
-<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-archwikieditor-standalone.user.js">download</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-archwikieditor-standalone.js">download</a></td>
 </tr>
 <tr>
 <td>ArchWiki-Patrol-Lite</td>
@@ -79,7 +79,7 @@ This is the table with the predefined configurations: read the section above for
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrollite.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikipatrollite-chromium.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikipatrollite-opera.user.js">download</a></td>
-<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-archwikipatrollite-standalone.user.js">download</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-archwikipatrollite-standalone.js">download</a></td>
 </tr>
 <tr>
 <td>ArchWiki-Patrol</td>
@@ -87,7 +87,7 @@ This is the table with the predefined configurations: read the section above for
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikipatrol.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikipatrol-chromium.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikipatrol-opera.user.js">download</a></td>
-<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-archwikipatrol-standalone.user.js">download</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-archwikipatrol-standalone.js">download</a></td>
 </tr>
 <tr>
 <td>ArchWiki-Bot</td>
@@ -95,11 +95,13 @@ This is the table with the predefined configurations: read the section above for
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikibot.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikibot-chromium.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikibot-opera.user.js">download</a></td>
-<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-archwikibot-standalone.user.js">download</a></td>
+<td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/standalone/WikiMonkey-archwikibot-standalone.js">download</a></td>
 </tr>
 </table>
 
 Alternatively, you can [[create your own configuration|Custom configuration]].
+
+**Note**: Plugins that require cross-origin requests are not available for the Chromium-native, Opera and standalone versions.
 
 ## Updates
 
