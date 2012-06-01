@@ -1,4 +1,5 @@
 * getNamespaceId(name)
+* getLocalLanguage()
 * getCategoryLanguages()
 * isCategoryLanguag(lang)
 * getI18nLanguages()
@@ -9,3 +10,6 @@
 * isAliveInterwikiLanguage(lang)
 * getDeadInterwikiLanguages()
 * isDeadInterwikiLanguage(lang)
+* getInterlanguageTag(language)
+* detectLanguage(title)
+* findAllInterlanguageLinks(source)
