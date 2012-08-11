@@ -2,5 +2,4 @@
 * recurseTreeContinue(params)
 * getSubCategories(parent, call, callArgs)
 * getAllMembers(parent, call, callArgs)
-* getParents(name, call, callArgs)
-* getInfo(name, call, callArgs)
+* getParentsAndInfo(name, call, callArgs)
