@@ -16,6 +16,16 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 
  **Note**: Chromium will first ask you whether you want to install the script with the native support or through Tampermonkey: of course you need to choose the latter by clicking on OK.
 
+ **Warning: Recent versions of Tampermonkey seem not to be able to install Wiki Monkey (and other scripts?) by simply opening them in the browser, crashing in the attempt.** If you experience this issue, please confirm the bug report [here](https://github.com/kynikos/wiki-monkey/issues/101). While I'm investigating it, you can still successfully install Wiki Monkey in Tampermonkey this way:
+ 1. Open the *install* link with another browser/HTTP-client and copy the content of the script
+ 2. In Chromium, go to *Tools* > *Extensions*
+ 3. Click on Tampermonkey's *Options*
+ 4. Click on the tab in the top-right corner with the little icon for installing new scripts
+ 5. Paste the content of the script in the *Editor*'s text area
+ 6. Click on the *Save* icon on the top-left corner of the *Editor* and confirm with *OK*
+
+ Wiki Monkey should be working at this point.
+
 * **Native support**
 
  Just click on the link of **one** of the Wiki Monkey configurations from the "Chromium native" column in the Configurations table further below and your browser should ask you to install it.
