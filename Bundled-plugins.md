@@ -13,7 +13,7 @@ These plugins will automate some repetitive modifications of the source text of 
 * [[Multiple line breaks|Plugin: Multiple line breaks]]
 * [[RegExp substitution|Plugin: RegExp substitution]]
 * [[Sync interlanguage links|Plugin: Sync interlanguage links]]
-* [[Use Template:AUR|Plugin: Use Template:AUR]]
+* [[Fix old AUR links|Plugin: Old AUR links]]
 
 ## Diff pages
 
@@ -36,7 +36,7 @@ Read [[this page|Bot interface]] for a description of Wiki Monkey's bot interfac
 
 * [[RegExp substitution|Plugin: RegExp substitution]]
 * [[Synchronize interlanguage links|Plugin: Sync interlanguage links]]
-* [[Replace direct AUR package links with Template:AUR|Plugin: Use Template:AUR]]
+* [[Replace old-style direct AUR package links with Template:AUR|Plugin: Old AUR links]]
 
 ## Special pages
 
