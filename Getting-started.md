@@ -113,8 +113,6 @@ If you want to enable **automatic updates**, choose *Show More Information* inst
 Scriptish's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
 
 ### Firefox (Greasemonkey)
-**Note**: Experimental feature: please check periodically for new releases, and in case Wiki Monkey is not updated please report a bug [here](https://github.com/kynikos/wiki-monkey/issues).
-
 Greasemonkey should enable automatic updates by default, you can check opening Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting *User Scripts*, right-clicking on *Wiki Monkey* and verifying *Automatic check for updates* is ticked.
 
 Greasemonkey's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
