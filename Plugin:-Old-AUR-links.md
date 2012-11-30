@@ -1,4 +1,4 @@
-This is an ArchWiki-specific plugin: it converts direct AUR package links to instances of Template:AUR.
+This is an ArchWiki-specific plugin: it converts direct AUR-1.x package links to instances of Template:AUR.
 
 **Note**: this plugin requires cross-origin requests, hence it will work only with the Scriptish/Greasemonkey/Tampermonkey configurations.
 
