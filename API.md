@@ -11,5 +11,6 @@ The API is still lacking descriptions for the various functions: although the si
 * [[WM.Log|API: WM.Log]]
 * [[WM.MW|API: WM.MW]]
 * [[WM.Parser|API: WM.Parser]]
+* [[WM.RecentChanges|API: WM.RecentChanges]]
 * [[WM.Tables|API: WM.Tables]]
 * [[WM.UI|API: WM.UI]]
