@@ -8,6 +8,7 @@ These plugins will automate some repetitive modifications of the source text of 
 
 * [[Fix header|Plugin: Fix header]]
 * [[Fix headings|Plugin: Fix headings]]
+* [[Fix links|Plugin: Fix links]]
 * [[Use code templates|Plugin: Use code templates]]
 * [[Expand contractions|Plugin: Expand contractions]]
 * [[Multiple line breaks|Plugin: Multiple line breaks]]
@@ -43,3 +44,9 @@ Read [[this page|Bot interface]] for a description of Wiki Monkey's bot interfac
 These plugins just execute generic automatic functions and can be used from *Special:SpecialPages*.
 
 * [[Update main ToC|Plugin: Update main ToC]]
+
+## Recent Changes
+
+These plugins are filters that can be applied to the Recent Changes page.
+
+* [[Default filter|Plugin: Recent Changes filter]]
