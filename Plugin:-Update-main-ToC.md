@@ -19,4 +19,5 @@ You need to pass a 2-element array as the third argument in the configuration ar
  * *replace*: an array for replacing the alternative text of category links; its values are the pattern of the regular expression, the flags of the regular expression and the new string
  * *keepAltName*: boolean, if there is already a link to a particular category, preserve its alternative name
  * *showIndices*: boolean, use hardcoded indices and sub-indices
+ * *rightToLeft*: boolean, adapt for right-to-left scripts
 2. the second element is the edit summary that will be submitted when saving the page
