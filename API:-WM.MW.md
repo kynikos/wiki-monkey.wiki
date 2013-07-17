@@ -9,3 +9,4 @@
 * getBacklinks(bltitle, blnamespace, call, callArgs)
 * getLanglinks(title, iwmap, call, callArgs)
 * getInterwikiMap(title, call, callArgs)
+* getSpecialList(qppage, siprop, call, callArgs)
