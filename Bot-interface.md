@@ -4,7 +4,7 @@ Below the *Plugin* box you will find the *Filter* box: if the page shows differe
 
 Finally, when you are fine with the defined selection, you can click on the *Start bot* button right above the logging area: you will see that while an article is processed it is highlighted in yellow, and when it is done processing, it is highlighted in light green. You can stop the bot whenever you want by clicking on the *Stop bot* button. The running plugin and bot will output their messages in the logging area. If a critical error overcomes, the bot will stop and the article that was being processed will be highlighted in bright red.
 
-The delay between the processing of each article is limited to 90 seconds for normal users and 8 seconds for authorized bots.
+The delay between the processing of each article is limited to 90 seconds for normal users and 8 seconds for authorized bots, unless the article has not been saved.
 
 **Warning: A bot is not a "fire-and-forget" tool, you should always make sure to keep an eye on what it is doing, since the algorithm it is using may not take into consideration particular cases that should be exempted or treated in a different manner. Also remember to examine the messages in the log at the bottom of Wiki Monkey's interface.**
 
