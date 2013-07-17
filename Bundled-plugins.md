@@ -44,6 +44,7 @@ Read [[this page|Bot interface]] for a description of Wiki Monkey's bot interfac
 These plugins just execute generic automatic functions and can be used from *Special:SpecialPages*.
 
 * [[Update main ToC|Plugin: Update main ToC]]
+* [[Fix double redirects|Plugin: Fix double redirects]]
 
 ## Recent Changes
 
