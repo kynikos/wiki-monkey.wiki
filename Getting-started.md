@@ -124,7 +124,7 @@ Tampermonkey should enable automatic updates by default, you can check opening *
 Chromium's native support for user scripts is rather limited and should not be able to update Wiki Monkey. If you want automatic or semi-automatic updates, it is recommended to use Tampermonkey as described in the Installation section.
 
 ### Opera (native)
-Due to how user scripts are installed in Opera, there is currently no way to have automatic or semi-automatic updates, you will have to check periodically and reinstall the script when a new version is released.
+Due to how user scripts are installed in Opera, there is currently no in-built way to have automatic or semi-automatic updates, you will have to check periodically and reinstall the script when a new version is released.
 
 ## Usage
 
