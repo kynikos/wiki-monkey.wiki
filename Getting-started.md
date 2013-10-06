@@ -3,7 +3,7 @@
 ### Firefox
 Make sure you have installed **either** the [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) extension (recommended) **or** the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) extension.
 
-Now just click on the link of **one** of the Wiki Monkey configurations from the "Scriptish/Greasemonkey/Tampermonkey" column in the [Configurations table][#configurations-table] further below and your browser should ask you to install it.
+Now just click on the link of **one** of the Wiki Monkey configurations from the "Scriptish/Greasemonkey/Tampermonkey" column in the [Configurations table][] further below and your browser should ask you to install it.
 
 ### Chromium
 Wiki Monkey can be installed in two ways: either using Tampermonkey or exploiting Chromium's native support for user scripts.
