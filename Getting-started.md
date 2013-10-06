@@ -3,7 +3,7 @@
 ### Firefox
 Make sure you have installed **either** the [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) extension (recommended) **or** the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) extension.
 
-Now just click on the link of **one** of the Wiki Monkey configurations from the "Scriptish/Greasemonkey/Tampermonkey" column in the Configurations table further below and your browser should ask you to install it.
+Now just click on the link of **one** of the Wiki Monkey configurations from the "Scriptish/Greasemonkey/Tampermonkey" column in the [Configurations table](#configurations-table) further below and your browser should ask you to install it.
 
 ### Chromium
 Wiki Monkey can be installed in two ways: either using Tampermonkey or exploiting Chromium's native support for user scripts.
@@ -12,13 +12,13 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 
  Make sure you have installed the [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension.
 
- Now just click on the link of **one** of the Wiki Monkey configurations from the "Scriptish/Greasemonkey/Tampermonkey" column in the Configurations table further below and your browser should ask you to install it.
+ Now just click on the link of **one** of the Wiki Monkey configurations from the "Scriptish/Greasemonkey/Tampermonkey" column in the [Configurations table](#configurations-table) further below and your browser should ask you to install it.
 
  **Note**: Chromium will first ask you whether you want to install the script with the native support or through Tampermonkey: of course you need to choose the latter by clicking on OK.
 
 * **Native support**
 
- Just click on the link of **one** of the Wiki Monkey configurations from the "Chromium native" column in the Configurations table further below and your browser should ask you to install it.
+ Just click on the link of **one** of the Wiki Monkey configurations from the "Chromium native" column in the [Configurations table](#configurations-table) further below and your browser should ask you to install it.
 
  **Note**: installing Wiki Monkey without Tampermonkey is **not** recommended since Chromium's native support is still [limited](http://www.chromium.org/developers/design-documents/user-scripts) and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
 
@@ -28,12 +28,12 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 
 In the *User JavaScript folder* field, select the directory where you will install user scripts.
 
-Now download **one** of the Wiki Monkey configurations from the "Opera" column in the Configurations table further below and save it in the folder you've chosen earlier.
+Now download **one** of the Wiki Monkey configurations from the "Opera" column in the [Configurations table](#configurations-table) further below and save it in the folder you've chosen earlier.
 
 **Note:** By default, Opera disables user scripts on pages accessed using the HTTPS protocol. If you want to run Wiki Monkey on such pages you will need to enable the [User Javascript on HTTPS](opera:config#UserPrefs|UserJavaScriptonHTTPS) setting in opera:config. In this case you will be prompted to allow the execution of Wiki Monkey the first time you access a secure page in each browsing session.
 
 ### Other browsers
-It should be possible to install Wiki Monkey in other browsers in ways similar to one of the browsers above. If your browser only supports raw JavaScript files, installing **one** of the Wiki Monkey configurations from the "standalone" column in the Configurations table further below may work.
+It should be possible to install Wiki Monkey in other browsers in ways similar to one of the browsers above. If your browser only supports raw JavaScript files, installing **one** of the Wiki Monkey configurations from the "standalone" column in the [Configurations table](#configurations-table) further below may work.
 
 ## Configurations table
 This is the table with the predefined configurations: read the section above for instructions on which link you must choose.
