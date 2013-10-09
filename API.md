@@ -2,6 +2,7 @@ The API is still lacking descriptions for the various functions: although the si
 
 ## Modules
 * [[WM (Core)|API: WM]]
+* [[WM.ArchPackages|API: WM.ArchPackages]]
 * [[WM.ArchWiki|API: WM.ArchWiki]]
 * [[WM.Bot|API: WM.Bot]]
 * [[WM.Cat|API: WM.Cat]]
@@ -14,3 +15,4 @@ The API is still lacking descriptions for the various functions: although the si
 * [[WM.RecentChanges|API: WM.RecentChanges]]
 * [[WM.Tables|API: WM.Tables]]
 * [[WM.UI|API: WM.UI]]
+* [[WM.WhatLinksHere|API: WM.WhatLinksHere]]
