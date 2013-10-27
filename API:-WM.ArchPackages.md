@@ -1,3 +1,5 @@
 * getAURInfo(arg, call, callArgs)
 * isOfficialPackage(pkg, call, callArgs)
+* isPackageGroup64 = function (grp, call, callArgs)
+* isPackageGroup32 = function (grp, call, callArgs)
 * isAURPackage(pkg, call, callArgs)
