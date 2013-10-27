@@ -1,4 +1,4 @@
-This is an ArchWiki-specific plugin: it checks the existence of the packages linked through Template:Pkg and Template:AUR and tries to update any broken template.
+This is an ArchWiki-specific plugin: it checks the existence of the packages and groups linked through Template:Pkg, Template:AUR and Template:Grp and tries to update any broken template.
 
 **Note**: this plugin requires cross-origin requests, hence it will work only with the Scriptish/Greasemonkey/Tampermonkey configurations.
 
