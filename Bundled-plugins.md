@@ -8,11 +8,11 @@ These plugins will automate some repetitive modifications of the source text of 
 
 * [[Fix header|Plugin: Fix header]]
 * [[Fix headings|Plugin: Fix headings]]
-* [[Fix links|Plugin: Fix links]]
+* [[Fix external links|Plugin: Fix external links]]
 * [[Use code templates|Plugin: Use code templates]]
 * [[Fix section links|Plugin: Fix section links]]
 * [[Expand contractions|Plugin: Expand contractions]]
-* [[Multiple line breaks|Plugin: Multiple line breaks]]
+* [[Squash multiple line breaks|Plugin: Squash multiple line breaks]]
 * [[RegExp substitution|Plugin: RegExp substitution]]
 * [[Sync interlanguage links|Plugin: Sync interlanguage links]]
 * [[Fix old AUR links|Plugin: Old AUR links]]
@@ -38,7 +38,7 @@ Read [[this page|Bot interface]] for a description of Wiki Monkey's bot interfac
 **Warning: A bot is not a "fire-and-forget" tool, you should always make sure to keep an eye on what it is doing, since the algorithm it is using may not take into consideration particular cases that should be exempted or treated in a different manner. Also remember to examine the messages in the log at the bottom of Wiki Monkey's interface.**
 
 * [[RegExp substitution|Plugin: RegExp substitution]]
-* [[Fix backlink fragments|Plugin: Fix backlink fragments]]
+* [[Fix links to specific sections of the target article|Plugin: Fix backlink fragments]]
 * [[Synchronize interlanguage links|Plugin: Sync interlanguage links]]
 * [[Replace old-style direct AUR package links with Template:AUR|Plugin: Old AUR links]]
 * [[Check packages linked with Pkg/AUR templates and possibly update them|Plugin: Update package templates]]
@@ -47,7 +47,7 @@ Read [[this page|Bot interface]] for a description of Wiki Monkey's bot interfac
 
 These plugins just execute generic automatic functions and can be used from *Special:SpecialPages*.
 
-* [[Update main ToC|Plugin: Update main ToC]]
+* [[Update category tree|Plugin: Update category tree]]
 * [[Fix double redirects|Plugin: Fix double redirects]]
 
 ## Recent Changes
