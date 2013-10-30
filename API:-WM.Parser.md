@@ -1,5 +1,4 @@
-* convertUnderscoresToSpaces(title)
-* convertSpacesToUnderscores(title)
+* squashContiguousWhitespace(title)
 * neutralizeNowikiTags(source)
 * findBehaviorSwitches(source, word)
 * findSectionLinks(source)
