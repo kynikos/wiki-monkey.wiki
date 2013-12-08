@@ -1,0 +1,10 @@
+### 1.14.0
+* The FixBacklinkFragments plugin now also supports Template:Related and Template:Related2 in wiki.archlinux.org
+* Added FixLinkFragments plugin: available in the editor, checks all the fragments in internal links; also supports Template:Related and Template:Related2 in wiki.archlinux.org
+* Added ArchWikiSummaryToRelated plugin: available in the editor, starts the conversion discussed in <https://wiki.archlinux.org/index.php/Help_talk:Style/Article_summary_templates#Deprecation_of_summaries_and_overviews>
+* The bot now marks unchanged pages in blue (changed pages are green)
+* Bugfixes
+* Additions to the API
+
+### 1.13.4
+No changes recorded here before 1.14.0
