@@ -1,5 +1,8 @@
 * squashContiguousWhitespace(title)
 * neutralizeNowikiTags(source)
+* dotEncode(text)
+* dotEncodeLinkBreakingFragmentCharacters(fragment)
+* compareArticleTitles(title1, title2)
 * findBehaviorSwitches(source, word)
 * findSectionLinks(source)
 * findInternalLinks(source, namespace, title)
