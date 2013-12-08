@@ -4,6 +4,7 @@ Wiki Monkey is a MediaWiki-compatible bot and editor assistant that can be used 
 * [[Getting started]]
 * [[Bundled plugins]]
 * [[Bot interface]]
+* [[Changelog]]
 * [[Troubleshooting]]
 * [[Custom configuration]]
 * [[Plugin development]]
