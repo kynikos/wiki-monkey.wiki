@@ -1,6 +1,6 @@
 * parseLinks(whitelist, source, iwmap)
-* queryLinks(api, queryTitle, title, whitelist, callEnd, callArgs)
+* queryLinks(api, queryTitle, title, whitelist, redirects, callEnd, callArgs)
 * createNewLink(title, url)
 * createVisitedLink(title, url, iwmap, api, source, timestamp, edittoken, links)
-* collectLinks(visitedlinks, newlinks, whitelist, callEnd, callArgs)
+* collectLinks(visitedlinks, newlinks, whitelist, redirects, callEnd, callArgs)
 * updateLinks(lang, url, iwmap, source, oldlinks, newlinks)
