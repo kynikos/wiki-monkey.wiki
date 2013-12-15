@@ -1,3 +1,6 @@
+### 1.14.2
+* Bugfixes
+
 ### 1.14.1
 * The SynchronizeInterlanguageLinks plugin will now just emit a warning in case of conflicts
 * Bugfixes
