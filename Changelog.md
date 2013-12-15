@@ -1,3 +1,8 @@
+### 1.14.1
+* The SynchronizeInterlanguageLinks plugin will now just emit a warning in case of conflicts
+* Bugfixes
+* Additions to the API
+
 ### 1.14.0
 * The FixBacklinkFragments plugin now also supports Template:Related and Template:Related2 in wiki.archlinux.org
 * Added FixLinkFragments plugin: available in the editor, checks all the fragments in internal links; also supports Template:Related and Template:Related2 in wiki.archlinux.org
