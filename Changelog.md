@@ -1,3 +1,8 @@
+### 1.14.3
+* The bot now has the same plugins available wherever it appears
+* Bugfixes
+* Additions to the API
+
 ### 1.14.2
 * Bugfixes
 
