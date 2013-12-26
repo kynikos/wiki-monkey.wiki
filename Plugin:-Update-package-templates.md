@@ -2,7 +2,7 @@ This is an ArchWiki-specific plugin: it checks the existence of the packages and
 
 **Note**: this plugin requires cross-origin requests, hence it will work only with the Scriptish/Greasemonkey/Tampermonkey configurations.
 
-This plugin is used both in editor pages and by the bot in Special:WhatLinksHere pages.
+This plugin is used both in editor pages and by the bot.
 
 ## [[Custom configuration]]
 
