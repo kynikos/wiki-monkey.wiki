@@ -1,3 +1,7 @@
+### 1.14.5
+* The bot now doesn't stop if it encounters a protected page, but bypasses it with a warning
+* Bugfixes
+
 ### 1.14.4
 * Bugfixes
 
