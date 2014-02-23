@@ -25,5 +25,5 @@
 * Bugfixes
 * Additions to the API
 
-### 1.13.4
+### Previous releases
 No changes recorded here before 1.14.0
