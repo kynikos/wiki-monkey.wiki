@@ -1,3 +1,8 @@
+### 1.14.6
+* Changes to Interlanguage module API
+* Changes to SynchronizeInterlanguageLinks plugin configuration
+* Bugfixes
+
 ### 1.14.5
 * The bot now doesn't stop if it encounters a protected page, but bypasses it with a warning
 * Bugfixes
