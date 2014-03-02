@@ -31,4 +31,4 @@
 * Additions to the API
 
 ### Previous releases
-No changes recorded here before 1.14.0
+No changes recorded here before 1.14.0, see the [commit history](https://github.com/kynikos/wiki-monkey/commits/master), the [milestones](https://github.com/kynikos/wiki-monkey/issues/milestones?state=closed) or use the [compare interface](https://github.com/kynikos/wiki-monkey/compare).
