@@ -1,3 +1,6 @@
+### 1.14.7
+* Bugfix
+
 ### 1.14.6
 * Changes to Interlanguage module API
 * Changes to SynchronizeInterlanguageLinks plugin configuration
