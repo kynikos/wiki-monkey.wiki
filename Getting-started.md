@@ -91,7 +91,7 @@ This is the table with the predefined configurations: read the section above for
 </tr>
 <tr>
 <td>ArchWiki-Bot</td>
-<td>Bot + specific tools for <a href="https://wiki.archlinux.org/">wiki.archlinux.org</a></td>
+<td>ArchWiki-Patrol + Bot with more specific tools for <a href="https://wiki.archlinux.org/">wiki.archlinux.org</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/WikiMonkey-archwikibot.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/chromium/WikiMonkey-archwikibot-chromium.user.js">install</a></td>
 <td><a href="https://raw.github.com/kynikos/wiki-monkey/master/src/configurations/opera/WikiMonkey-archwikibot-opera.user.js">download</a></td>
