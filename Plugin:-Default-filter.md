@@ -1,6 +1,6 @@
 This plugin is specific to <https://wiki.archlinux.org/>.
 
-This plugin filters the articles in the Recent Changes page. Currently its only functionality is grouping the changes by the language of the affected article
+This plugin filters the articles in the Recent Changes and New Pages pages. Currently its only functionality is grouping the list entries by the language of the respective article.
 
 **Note:** this plugin is designed to work on top of MediaWiki's Recent Changes filter, which can be enabled in the user preferences.
 
