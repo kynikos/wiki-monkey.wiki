@@ -53,8 +53,8 @@ These plugins just execute generic automatic functions and can be used from *Spe
 * [[Update category tree|Plugin: Update category tree]]
 * [[Fix double redirects|Plugin: Fix double redirects]]
 
-## Recent Changes
+## Recent Changes and New Pages
 
-These plugins are filters that can be applied to the Recent Changes page.
+These plugins are filters that can be applied to the Recent Changes and New Pages pages.
 
-* [[Default filter|Plugin: Recent Changes filter]]
+* [[Default filter|Plugin: Default filter]]
