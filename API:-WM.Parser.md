@@ -11,6 +11,7 @@
 * findCategories(source)
 * findInterlanguageLinks(source, language)
 * findVariables(source, variable)
+* findVariablesPattern(source, pattern)
 * findTemplates(source, template)
 * findTemplatesPattern(source, pattern)
 * findTransclusions(source, namespace, title)
