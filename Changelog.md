@@ -3,11 +3,6 @@
 * Log: it is now possible to save it to a file and hide info-level messages. Also, working links are now output when mentioning articles or web pages in general
 * Added interface to FixBacklinkFragments plugin for specifying the target title
 * Added plugin to replace FAQ template on wiki.archlinux.org
-* New Filters module (replaces RecentChanges)
-* Rewritten Parser module, changed return values
-* Log module: logHidden, linkToPage, linkToWikiPage
-* WhatLinksHere module: isWhatLinksHerePage
-* MW module: getActiveUsers
 * API additions and changes
 * Bugfixes and code improvements
 
