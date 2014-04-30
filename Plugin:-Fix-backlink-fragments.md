@@ -1,4 +1,4 @@
-Bot plugin that checks and tries to fix any broken links to specific sections of the target article.
+Bot plugin that checks and tries to fix any broken links to specific sections of a target article which can be specified through a text field.
 
 This plugin also supports Template:Related and Template:Related2 in wiki.archlinux.org.
 
