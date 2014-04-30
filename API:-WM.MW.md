@@ -12,3 +12,4 @@
 * getInterwikiMap(title, call, callArgs)
 * fixInterwikiUrl(url)
 * getSpecialList(qppage, siprop, call, callArgs)
+* getActiveUsers(augroup, call, callArgs)
