@@ -1,4 +1,5 @@
 * logHidden(text)
+* logJson(component, data)
 * logDebug(text)
 * logInfo(text)
 * logWarning(text)
