@@ -1,1 +1,8 @@
-test
+* [[Getting started]]
+* [[Bundled plugins]]
+* [[Bot interface]]
+* [[Changelog]]
+* [[Troubleshooting]]
+* [[Custom configuration]]
+* [[Plugin development]]
+* [[API]]
