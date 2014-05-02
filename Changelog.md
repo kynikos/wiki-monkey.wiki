@@ -1,3 +1,7 @@
+### 1.15.1
+* Bugfixes
+* API additions
+
 ### 1.15.0
 * Added a filter to Special:NewPages similar to the one in Special:RecentChanges
 * Log: it is now possible to save it to a file and hide info-level messages. Also, working links are now output when mentioning articles or web pages in general
