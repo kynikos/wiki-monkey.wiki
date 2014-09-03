@@ -2,7 +2,7 @@
 
 ### Firefox
 
-**WARNING**: As of 2014-09-03, Scriptish and GreaseMonkey <sup>**[since what versions?]**</sup> will not work correctly with Firefox 32+ <sup>**[add upstream bug reports]**</sup>. Until new versions are released, or a workaround is implemented in Wiki Monkey, Firefox users will have to install and use the "Chromium native" version from the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) (yes, it should work because it is not really Chromium-specific, it just does not have dependencies on GreaseMonkey/Scriptish/TamperMonkey specific API). Note that unfortunately plugins that require cross-origin requests will not be available.
+**WARNING**: As of 2014-09-03, Scriptish and GreaseMonkey will not work correctly with Firefox 32+. Until new versions are released, or a workaround is implemented in Wiki Monkey, Firefox users will have to install and use the "Chromium native" version from the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) (yes, it should work because it is not really Chromium-specific, it just does not have dependencies on GreaseMonkey/Scriptish/TamperMonkey specific API). Note that unfortunately plugins that require cross-origin requests will not be available. Please follow [bug #190](https://github.com/kynikos/wiki-monkey/issues/190) to be notified when it will be possible to re-install the more proper version of Wiki Monkey.
 
 Make sure you have installed **either** the [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) extension (recommended) **or** the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) extension.
 
