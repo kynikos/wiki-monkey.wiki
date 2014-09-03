@@ -10,7 +10,7 @@
 
 Make sure you have installed **either** the [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) extension (recommended) **or** the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) extension.
 
-Now just click on the link of **one** of the Wiki Monkey configurations from the <s>"Scriptish/Greasemonkey/Tampermonkey"</s>"Chromium native"<sup>see WARNING above</sup> column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
+Now just click on the link of **one** of the Wiki Monkey configurations from the <s>"Scriptish/Greasemonkey/Tampermonkey"</s>"Chromium native" (see WARNING above) column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
 
 ### Chromium
 Wiki Monkey can be installed in two ways: either using Tampermonkey or exploiting Chromium's native support for user scripts.
