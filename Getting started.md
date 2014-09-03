@@ -4,13 +4,13 @@
 
 ***
 
-**WARNING**: As of 2014-09-03, Scriptish and GreaseMonkey will not work correctly with Firefox 32+. Until new versions are released, or a workaround is implemented in Wiki Monkey, Firefox users will have to install and use the "Chromium native" version from the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) (yes, it should work because it is not really Chromium-specific, it just does not have dependencies on GreaseMonkey/Scriptish/TamperMonkey specific API). Note that unfortunately plugins that require cross-origin requests will not be available. Please follow [bug #190](https://github.com/kynikos/wiki-monkey/issues/190) to be notified when it will be possible to re-install the more proper version of Wiki Monkey.
+**WARNING**: Starting from version 1.16.0, Wiki Monkey does not support Scriptish anymore. The Firefox users who were using it should install GreaseMonkey instead and reinstall Wiki Monkey.
 
 ***
 
-Make sure you have installed **either** the [Scriptish](https://addons.mozilla.org/en-US/firefox/addon/scriptish/) extension (recommended) **or** the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) extension.
+Make sure you have installed the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) extension.
 
-Now just click on the link of **one** of the Wiki Monkey configurations from the <s>"Scriptish/Greasemonkey/Tampermonkey"</s>"Chromium native" (see WARNING above) column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
+Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
 
 ### Chromium
 Wiki Monkey can be installed in two ways: either using Tampermonkey or exploiting Chromium's native support for user scripts.
@@ -19,7 +19,7 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 
  Make sure you have installed the [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension.
 
- Now just click on the link of **one** of the Wiki Monkey configurations from the "Scriptish/Greasemonkey/Tampermonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
+ Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
 
  **Note**: Chromium will first ask you whether you want to install the script with the native support or through Tampermonkey: of course you need to choose the latter by clicking on OK.
 
@@ -51,7 +51,7 @@ This is the table with the predefined configurations: read the section above for
 <tr>
 <th>Name</th>
 <th>Description</th>
-<th>Scriptish/Greasemonkey/Tampermonkey</th>
+<th>Greasemonkey/Tampermonkey</th>
 <th>Chromium native</th>
 <th>Opera</th>
 <th>standalone</th>
@@ -111,13 +111,6 @@ Alternatively, you can [[create your own configuration|Custom configuration]].
 **Note**: Plugins that require cross-origin requests are not available for the Chromium-native, Opera and standalone versions.
 
 ## Updates
-
-### Firefox (Scriptish)
-Open Firefox's *Add-ons Manager* (*Tools -> Add-ons*), select *User Scripts*, right-click on Wiki Monkey and choose *Find Updates*.
-
-If you want to enable **automatic updates**, choose *Show More Information* instead, then set *Automatic Updates* to *On*.
-
-Scriptish's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
 
 ### Firefox (Greasemonkey)
 Greasemonkey should enable automatic updates by default, you can check opening Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting *User Scripts*, right-clicking on *Wiki Monkey* and verifying *Automatic check for updates* is ticked.
