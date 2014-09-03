@@ -1,3 +1,7 @@
+### 1.16.0
+* **Dropped support for Scriptish**
+* *[adding more changes soon...]*
+
 ### 1.15.1
 * Bugfixes
 * API additions
