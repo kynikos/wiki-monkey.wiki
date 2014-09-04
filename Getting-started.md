@@ -4,7 +4,7 @@
 
 ***
 
-**WARNING**: Starting from version 1.16.0, Wiki Monkey does not support Scriptish anymore. The Firefox users who were using it should install GreaseMonkey instead and reinstall Wiki Monkey.
+**WARNING**: Starting from version 1.16.0, Wiki Monkey does not support Scriptish anymore. The Firefox users who were using it should install Greasemonkey instead and reinstall Wiki Monkey.
 
 ***
 
@@ -21,13 +21,11 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 
  Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
 
- **Note**: Chromium will first ask you whether you want to install the script with the native support or through Tampermonkey: of course you need to choose the latter by clicking on OK.
-
 * **Native support**
 
  Just click on the link of **one** of the Wiki Monkey configurations from the "Chromium native" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
 
- **Note**: installing Wiki Monkey without Tampermonkey is **not** recommended since Chromium's native support is still [limited](http://www.chromium.org/developers/design-documents/user-scripts) and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
+ **Note**: installing Wiki Monkey without Tampermonkey is **not** recommended since Chromium's native support is [limited](http://www.chromium.org/developers/design-documents/user-scripts) and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
 
 ### Opera
 * For UNIX and Windows, go to: *Opera menu > Settings > Preferences > Advanced > Content > JavaScript options*
@@ -45,7 +43,7 @@ It should be possible to install Wiki Monkey in other browsers in ways similar t
 ## Configurations table
 This is the table with the predefined configurations: read the section above for instructions on which link you must choose.
 
-**Warning: although it is possible to keep multiple configurations of Wiki Monkey installed together, make sure to enable only one at a time.**
+**Warning: although some browsers/extensions make it possible to keep multiple configurations of Wiki Monkey installed together, ensure you have only one enabled at a time.**
 
 <table>
 <tr>
