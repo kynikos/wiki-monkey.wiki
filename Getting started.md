@@ -119,23 +119,9 @@ Alternatively, you can [[create your own configuration|Custom configuration]].
 
 ## Updates
 
-### Firefox (Greasemonkey)
-Greasemonkey should enable automatic updates by default, you can check opening Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting *User Scripts*, right-clicking on *Wiki Monkey* and verifying *Automatic check for updates* is ticked.
+* Greasemonkey (Firefox), Tampermonkey (Chromium) and Violentmonkey (Opera) should all be able to update Wiki Monkey automatically. You can check that automatic updates are enabled in the respective extensions' interfaces.
 
-Greasemonkey's perferences are available in Firefox's *Add-ons Manager* (*Tools -> Add-ons*), selecting the *Extensions* tab.
-
-### Chromium (Tampermonkey)
-Tampermonkey should enable automatic updates by default, you can check opening *Tools -> Extensions*, selecting Tampermonkey's options, selecting the *Settings* tab and verifying the settings for *Check Interval* in the *Script Update* section.
-
-### Chromium (native)
-Chromium's native support for user scripts is rather limited and should not be able to update Wiki Monkey. If you want automatic or semi-automatic updates, it is recommended to use Tampermonkey as described in the Installation section.
-
-### Opera (Violentmonkey)
-
-**TODO**
-
-### Opera (native)
-Due to how user scripts are installed in Opera, there is currently no in-built way to have automatic or semi-automatic updates, you will have to check periodically and reinstall the script when a new version is released.
+* Chromium's and Opera's native support for user scripts is rather limited and should not be able to update Wiki Monkey. If you want automatic or semi-automatic updates, it is recommended to use Tampermonkey or Violentmonkey as described in the Installation section.
 
 ## Usage
 
