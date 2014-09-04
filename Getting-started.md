@@ -6,10 +6,10 @@ Make sure you have installed the [Greasemonkey](https://addons.mozilla.org/en-US
 
 Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey/Violentmonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
 
+**Note**: Starting from version 1.16.0, Wiki Monkey does not support Scriptish anymore. The Firefox users who were using it should install Greasemonkey instead and reinstall Wiki Monkey.
+
 ### Chromium
 Wiki Monkey can be installed in two ways: either using Tampermonkey or exploiting Chromium's native support for user scripts.
-
-**Note**: Starting from version 1.16.0, Wiki Monkey does not support Scriptish anymore. The Firefox users who were using it should install Greasemonkey instead and reinstall Wiki Monkey.
 
 * **Tampermonkey (recommended)**
 
