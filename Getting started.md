@@ -10,7 +10,7 @@
 
 Make sure you have installed the [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) extension.
 
-Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
+Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey/Violentmonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
 
 ### Chromium
 Wiki Monkey can be installed in two ways: either using Tampermonkey or exploiting Chromium's native support for user scripts.
@@ -19,7 +19,7 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 
  Make sure you have installed the [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension.
 
- Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
+ Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey/Violentmonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
 
 * **Native support**
 
@@ -28,14 +28,23 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
  **Note**: installing Wiki Monkey without Tampermonkey is **not** recommended since Chromium's native support is [limited](http://www.chromium.org/developers/design-documents/user-scripts) and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
 
 ### Opera
-* For UNIX and Windows, go to: *Opera menu > Settings > Preferences > Advanced > Content > JavaScript options*
-* For Mac, go to: *Opera menu > Preferences > Advanced > Content > JavaScript options*
 
-In the *User JavaScript folder* field, select the directory where you will install user scripts.
+* **Violentmonkey (recommended)**
 
-Now download **one** of the Wiki Monkey configurations from the "Opera" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and save it in the folder you've chosen earlier.
+ Make sure you have installed the [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey) extension.
 
-**Note:** By default, Opera disables user scripts on pages accessed using the HTTPS protocol. If you want to run Wiki Monkey on such pages you will need to enable the [User Javascript on HTTPS](opera:config#UserPrefs|UserJavaScriptonHTTPS) setting in opera:config. In this case you will be prompted to allow the execution of Wiki Monkey the first time you access a secure page in each browsing session.
+ Now just click on the link of **one** of the Wiki Monkey configurations from the "Greasemonkey/Tampermonkey/Violentmonkey" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and your browser should ask you to install it.
+
+* **Native support**
+
+ * For UNIX and Windows, go to: *Opera menu > Settings > Preferences > Advanced > Content > JavaScript options*
+ * For Mac, go to: *Opera menu > Preferences > Advanced > Content > JavaScript options*
+
+ In the *User JavaScript folder* field, select the directory where you will install user scripts.
+
+ Now download **one** of the Wiki Monkey configurations from the "Opera" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and save it in the folder you've chosen earlier.
+
+ **Note:** By default, Opera disables user scripts on pages accessed using the HTTPS protocol. If you want to run Wiki Monkey on such pages you will need to enable the [User Javascript on HTTPS](opera:config#UserPrefs|UserJavaScriptonHTTPS) setting in opera:config. In this case you will be prompted to allow the execution of Wiki Monkey the first time you access a secure page in each browsing session.
 
 ### Other browsers
 It should be possible to install Wiki Monkey in other browsers in ways similar to one of the browsers above. If your browser only supports raw JavaScript files, installing **one** of the Wiki Monkey configurations from the "standalone" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below may work.
@@ -49,7 +58,7 @@ This is the table with the predefined configurations: read the section above for
 <tr>
 <th>Name</th>
 <th>Description</th>
-<th>Greasemonkey/Tampermonkey</th>
+<th>Greasemonkey/Tampermonkey/Violentmonkey</th>
 <th>Chromium native</th>
 <th>Opera</th>
 <th>standalone</th>
