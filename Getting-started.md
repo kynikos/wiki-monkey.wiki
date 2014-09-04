@@ -46,7 +46,7 @@ Wiki Monkey can be installed in two ways: either using Violentmonkey or exploiti
 
  Now download **one** of the Wiki Monkey configurations from the "Opera native" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and save it in the folder you've chosen earlier.
 
- **Note**: installing Wiki Monkey without Violentmonkey is **not** recommended since Opera's native support is limited and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
+ **Note**: installing Wiki Monkey without Violentmonkey is **not** recommended since Opera's native support is [limited](http://www.opera.com/docs/userjs/) and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
 
  **Note:** By default, Opera disables user scripts on pages accessed using the HTTPS protocol. If you want to run Wiki Monkey on such pages you will need to enable the [User Javascript on HTTPS](opera:config#UserPrefs|UserJavaScriptonHTTPS) setting in opera:config. In this case you will be prompted to allow the execution of Wiki Monkey the first time you access a secure page in each browsing session.
 
@@ -62,7 +62,7 @@ This is the table with the predefined configurations: read the section above for
 <tr>
 <th>Name</th>
 <th>Description</th>
-<th>Greasemonkey/Tampermonkey/Violentmonkey</th>
+<th>Greasemonkey, Tampermonkey, Violentmonkey</th>
 <th>Chromium native</th>
 <th>Opera native</th>
 <th>standalone</th>
