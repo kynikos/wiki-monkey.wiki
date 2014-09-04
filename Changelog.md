@@ -1,5 +1,6 @@
 ### 1.16.0
 * **Dropped support for Scriptish**
+* Added support for cross-domain plugins in Opera through the Violent Monkey extension
 * Bugfixes
 * Changes to the API
 
