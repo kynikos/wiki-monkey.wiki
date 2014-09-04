@@ -44,7 +44,9 @@ Wiki Monkey can be installed in two ways: either using Violentmonkey or exploiti
 
  In the *User JavaScript folder* field, select the directory where you will install user scripts.
 
- Now download **one** of the Wiki Monkey configurations from the "Opera" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and save it in the folder you've chosen earlier.
+ Now download **one** of the Wiki Monkey configurations from the "Opera native" column in the [Configurations table](https://github.com/kynikos/wiki-monkey/wiki/Getting-started#configurations-table) further below and save it in the folder you've chosen earlier.
+
+ **Note**: installing Wiki Monkey without Violentmonkey is **not** recommended since Opera's native support is limited and some features may not work correctly, as is the case of updates. Besides, plugins that require cross-origin requests will not be available.
 
  **Note:** By default, Opera disables user scripts on pages accessed using the HTTPS protocol. If you want to run Wiki Monkey on such pages you will need to enable the [User Javascript on HTTPS](opera:config#UserPrefs|UserJavaScriptonHTTPS) setting in opera:config. In this case you will be prompted to allow the execution of Wiki Monkey the first time you access a secure page in each browsing session.
 
@@ -62,7 +64,7 @@ This is the table with the predefined configurations: read the section above for
 <th>Description</th>
 <th>Greasemonkey/Tampermonkey/Violentmonkey</th>
 <th>Chromium native</th>
-<th>Opera</th>
+<th>Opera native</th>
 <th>standalone</th>
 </tr>
 <tr>
@@ -117,7 +119,7 @@ This is the table with the predefined configurations: read the section above for
 
 Alternatively, you can [[create your own configuration|Custom configuration]].
 
-**Note**: Plugins that require cross-origin requests are not available for the Chromium-native, Opera and standalone versions.
+**Note**: Plugins that require cross-origin requests are not available for the Chromium-native, Opera-native and standalone versions.
 
 ## Updates
 
@@ -131,6 +133,10 @@ Tampermonkey should enable automatic updates by default, you can check opening *
 
 ### Chromium (native)
 Chromium's native support for user scripts is rather limited and should not be able to update Wiki Monkey. If you want automatic or semi-automatic updates, it is recommended to use Tampermonkey as described in the Installation section.
+
+### Opera (Violentmonkey)
+
+**TODO**
 
 ### Opera (native)
 Due to how user scripts are installed in Opera, there is currently no in-built way to have automatic or semi-automatic updates, you will have to check periodically and reinstall the script when a new version is released.
