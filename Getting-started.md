@@ -29,6 +29,8 @@ Wiki Monkey can be installed in two ways: either using Tampermonkey or exploitin
 
 ### Opera
 
+Wiki Monkey can be installed in two ways: either using Violentmonkey or exploiting Opera's native support for user scripts.
+
 * **Violentmonkey (recommended)**
 
  Make sure you have installed the [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey) extension.
