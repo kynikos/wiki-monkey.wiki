@@ -14,7 +14,6 @@ These plugins will automate some repetitive modifications of the source text of 
 * [[Expand contractions|Plugin: Expand contractions]]
 * [[Squash multiple line breaks|Plugin: Squash multiple line breaks]]
 * [[Convert summary to related|Plugin: Convert summary to related]]
-* [[Replace FAQ template|Plugin: Replace FAQ template]]
 * [[RegExp substitution|Plugin: RegExp substitution]]
 * [[Fix external section links|Plugin: Fix external section links]]
 * [[Sync interlanguage links|Plugin: Sync interlanguage links]]
