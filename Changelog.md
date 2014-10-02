@@ -1,3 +1,7 @@
+### 1.16.1
+* Fixed the default configurations that 1.14.3 broke
+* Removed the ArchWikiDeprecateFaq plugin (task completed)
+
 ### 1.16.0
 * **Dropped support for Scriptish**
 * Added support for cross-domain plugins in Opera through the Violentmonkey extension
