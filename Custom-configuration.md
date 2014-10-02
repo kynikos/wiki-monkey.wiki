@@ -38,6 +38,7 @@ Each "configuration" array is structured as defined further below in the page.
 #### "Filter" format
 
 * `WM.UI.setRecentChanges(arg)`; defines the plugins that will be installed in *Special:RecentChanges*.
+* `WM.UI.setNewPages(arg)`; defines the plugins that will be installed in *Special:NewPages*.
 
 `arg` is an array that defines the plugins that will be available in the Recent Changes filter: each element of this array is another array that defines the configuration of a specific plugin.
 
