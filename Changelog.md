@@ -1,6 +1,8 @@
 ### 2.0.0
-**All users are required to reinstall Wiki Monkey**
-The old scripts will still be supported through a parallel **1.17.0** version,
+**All users are required to reinstall Wiki Monkey** through the new links in
+[[Getting started]].
+
+The old scripts will still be supported in a parallel **1.17.0** version,
 but they will be completely deprecated in the next releases.
 
 * Support for Chromium's and Opera's native user script engines is

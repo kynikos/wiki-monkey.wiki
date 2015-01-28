@@ -24,7 +24,7 @@ moment is "Plugins".
 
 ### Plugins
 
-Under this main key, the installed plugins can be configures: they are grouped
+Under this main key, the installed plugins can be configured: they are grouped
 under some keys that refer to the group of pages where they will be shown:
 
 * **Bot:** [[Bundled plugins#list-pages]]

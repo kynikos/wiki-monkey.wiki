@@ -3,7 +3,7 @@ some particular pages in the wiki.
 
 ## Editor pages
 
-Interface: [[Menu|Usage#menu-interface]].
+Interface: [[Menu|Usage#menu-interface]]
 
 These plugins will automate some repetitive modifications of the source text of
 the article open for editing, as if you were performing them manually, so you
@@ -30,7 +30,7 @@ Monkey's interface.**
 
 ## Diff pages
 
-Interface: [[Menu|Usage#menu-interface]].
+Interface: [[Menu|Usage#menu-interface]]
 
 These plugins base their actions on diff pages.
 
@@ -38,7 +38,7 @@ These plugins base their actions on diff pages.
 
 ## List pages
 
-Interface: [[Bot|Usage#bot-interface]].
+Interface: [[Bot|Usage#bot-interface]]
 
 These plugins are used by Wiki Monkey's bot, which executes their functions
 automatically on lists of pages. Currently it supports:
@@ -62,7 +62,7 @@ bottom of Wiki Monkey's interface.**
 
 ## Special pages
 
-Interface: [[Menu|Usage#menu-interface]].
+Interface: [[Menu|Usage#menu-interface]]
 
 These plugins just execute generic automatic functions and can be used from
 *Special:SpecialPages*.
@@ -72,7 +72,7 @@ These plugins just execute generic automatic functions and can be used from
 
 ## Recent Changes and New Pages
 
-Interface: [[Filter|Usage#filter-interface]].
+Interface: [[Filter|Usage#filter-interface]]
 
 These plugins are filters that can be applied to the Recent Changes and New
 Pages pages.
