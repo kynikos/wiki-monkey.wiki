@@ -1,3 +1,4 @@
+* getWikiPaths(href)
 * getWikiUrls(href)
 * getTitleFromWikiUrl(url)
 * callAPIGet(params, api, call, callArgs)

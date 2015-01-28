@@ -9,3 +9,4 @@
 * detectLanguage(title)
 * findAllInterlanguageLinks(source)
 * findInternalInterlanguageLinks(source)
+* getTableOfContents(tag)
