@@ -8,9 +8,9 @@ Each plugin is represented by a button with a descriptive label: clicking on
 the button will simply execute it and log any output in the low below. If a
 button has an additional ">" button on its right, it represents a submenu:
 clicking on the ">" button opens the submenu, while clicking on the labeled
-button executes all the plugins in the submenu sequentially. The root menu also
-has a "\*" button on the left: this will execute all the installed plugins
-sequentially.
+button executes all the plugins in the submenu sequentially. Submenus have a
+"<" button that returns to the parent menu. The root menu also has a "\*"
+button on the left: this will execute all the installed plugins sequentially.
 
 ## Bot interface
 
