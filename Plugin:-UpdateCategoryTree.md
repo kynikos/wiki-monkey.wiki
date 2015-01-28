@@ -30,7 +30,7 @@ You need to pass a 2-element array as the third argument in the
        category, preserve its alternative name
      * *showIndices*: boolean, use hardcoded indices and sub-indices
      * *rightToLeft*: boolean, adapt for right-to-left scripts
-   * or an 2-item array whose items are:
+   * or a 2-item array whose items are:
      1. the name of a database of category tree pages; the only currently
        built-in database name is "ArchWiki"
      2. the language tag for the category tree to update
