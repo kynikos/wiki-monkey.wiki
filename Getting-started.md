@@ -24,8 +24,11 @@ It could be possible to install Wiki Monkey in other browsers in ways similar
 to one of the browsers above. If your browser only supports raw JavaScript
 files, try to use the following "standalone" versions of Wiki Monkey:
 
-* **ArchWiki**: [install](https://raw.github.com/kynikos/wiki-monkey/master/scripts/WikiMonkey-ArchWiki-standalone.user.js)
-* **Wikipedia**: [install](https://raw.github.com/kynikos/wiki-monkey/master/scripts/WikiMonkey-Wikipedia-standalone.user.js)
+* **ArchWiki**: [install/download](https://raw.github.com/kynikos/wiki-monkey/master/scripts/WikiMonkey-ArchWiki-standalone.user.js)
+* **Wikipedia**: [install/download](https://raw.github.com/kynikos/wiki-monkey/master/scripts/WikiMonkey-Wikipedia-standalone.user.js)
+
+**Note** that when using the standalone version the plugins that need
+cross-domain requests will not work, so they are disabled in the configuration.
 
 When installed in this way, Wiki Monkey will hardly be updated automatically,
 so you will have to manually check for updates periodically, or watch this
