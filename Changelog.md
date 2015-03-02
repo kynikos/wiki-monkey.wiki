@@ -1,3 +1,10 @@
+### 2.0.1
+Also released as **1.17.1**.
+
+* ArchWiki: adaptations after split of Japanese articles
+* Bugfixes
+* Changes to the API
+
 ### 2.0.0
 **All users are required to reinstall Wiki Monkey** through the new links in
 [[Getting started]].
