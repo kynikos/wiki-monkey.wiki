@@ -14,17 +14,22 @@ saving the page manually.
 saving the page. Also examine the messages in the log at the bottom of Wiki
 Monkey's interface.**
 
+Generic plugins:
+
+* [[Fix section links|Plugin:-FixFragments]]
+* [[Expand contractions|Plugin:-ExpandContractions]]
+* [[Squash multiple line breaks|Plugin:-MultipleLineBreaks]]
+* [[RegExp substitution|Plugin:-SimpleReplace]]
+* [[Fix external section links|Plugin:-FixLinkFragments]]
+* [[Sync interlanguage links|Plugin:-SynchronizeInterlanguageLinks]]
+
+ArchWiki-specific plugins:
+
 * [[Fix header|Plugin:-ArchWikiFixHeader]]
 * [[Fix headings|Plugin:-ArchWikiFixHeadings]]
 * [[Fix external links|Plugin:-ArchWikiFixLinks]]
 * [[Use code templates|Plugin:-ArchWikiNewTemplates]]
-* [[Fix section links|Plugin:-FixFragments]]
-* [[Expand contractions|Plugin:-ExpandContractions]]
-* [[Squash multiple line breaks|Plugin:-MultipleLineBreaks]]
 * [[Convert summary to related|Plugin:-ArchWikiSummaryToRelated]]
-* [[RegExp substitution|Plugin:-SimpleReplace]]
-* [[Fix external section links|Plugin:-FixLinkFragments]]
-* [[Sync interlanguage links|Plugin:-SynchronizeInterlanguageLinks]]
 * [[Fix old AUR links|Plugin:-ArchWikiOldAURLinks]]
 * [[Update package templates|Plugin:-ArchWikiUpdatePackageTemplates]]
 
@@ -34,7 +39,7 @@ Interface: [[Menu|Usage#menu-interface]]
 
 These plugins base their actions on diff pages.
 
-* [[Quick report|Plugin:-ArchWikiQuickReport]]
+* [[Quick report|Plugin:-ArchWikiQuickReport]] (ArchWiki-specific)
 
 ## List pages
 
@@ -54,9 +59,14 @@ take into consideration particular cases that should be exempted or treated in
 a different manner. Also remember to examine the messages in the log at the
 bottom of Wiki Monkey's interface.**
 
+Generic plugins:
+
 * [[RegExp substitution|Plugin:-SimpleReplace]]
 * [[Fix links to specific sections of the target article|Plugin:-FixBacklinkFragments]]
 * [[Synchronize interlanguage links|Plugin:-SynchronizeInterlanguageLinks]]
+
+ArchWiki-specific plugins:
+
 * [[Replace old-style direct AUR package links with Template:AUR|Plugin:-ArchWikiOldAURLinks]]
 * [[Check packages linked with Pkg/AUR templates and possibly update them|Plugin:-ArchWikiUpdatePackageTemplates]]
 
@@ -77,5 +87,5 @@ Interface: [[Filter|Usage#filter-interface]]
 These plugins are filters that can be applied to the Recent Changes and New
 Pages pages.
 
-* [[Recent Changes filter|Plugin:-ArchWikiRCFilter]]
-* [[New Pages filter|Plugin:-ArchWikiNPFilter]]
+* [[Recent Changes filter|Plugin:-ArchWikiRCFilter]] (ArchWiki-specific)
+* [[New Pages filter|Plugin:-ArchWikiNPFilter]] (ArchWiki-specific)
