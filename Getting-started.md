@@ -37,7 +37,8 @@ GitHub's project.
 ## Usage
 
 Wiki Monkey's functions are provided by plugins whose interfaces can be
-accessed from within some particular pages in the wiki.
+accessed from within some particular pages in the wiki. Also some modifications
+to MediaWiki's interface are installed.
 
 See [[Usage]] and [[Bundled plugins]] for more information.
 

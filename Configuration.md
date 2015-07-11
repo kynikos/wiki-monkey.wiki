@@ -19,8 +19,20 @@ installed plugins, including any disabled ones.
 
 ## Configuration object
 
-The configuration object's root level is a dictionary whose only key for the
-moment is "Plugins".
+The configuration object's root level is a dictionary whose keys define the two
+main sections of Wiki Monkey's functions: "Mods" and "Plugins".
+
+### Mods
+
+Under this main key, the functions that modify MediaWiki's behavior can be
+configured: they are grouped under some keys that refer to the group of pages
+where they will work (currently only Editor pages):
+
+* **Editor:**
+  * `disable_edit_summary_submit_on_enter`: set to `true` to suppress the
+    default browser behavior of saving a page when, usually accidentally,
+    pressing Enter in the Summary field of an editor page; set to `false` to
+    preserve the default functionality.
 
 ### Plugins
 

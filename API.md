@@ -16,6 +16,7 @@ order to make your plugin work, just ask a question in the
 * [[WM.Interlanguage|API:-Interlanguage]]
 * [[WM.Log|API:-Log]]
 * [[WM.Menu|API:-Menu]]
+* [[WM.Mods|API:-Mods]]
 * [[WM.MW|API:-MW]]
 * [[WM.Parser|API:-Parser]]
 * [[WM.Tables|API:-Tables]]

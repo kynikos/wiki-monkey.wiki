@@ -1,6 +1,8 @@
 Wiki Monkey's functions are provided by [[plugins|Bundled plugins]] which can
-be operated within some particular pages in the wiki. They can be presented in
-different kinds of interfaces, described below.
+be operated within some particular pages in the wiki. In addition, some
+[[modifications|Configuration#mods]] to MediaWiki's interface are installed.
+
+Plugins can be presented in different kinds of interfaces, described below.
 
 ## Menu interface
 

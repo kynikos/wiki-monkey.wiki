@@ -1,3 +1,10 @@
+### 2.0.2
+Also released as **1.17.2**.
+
+* Prevent saving a page when (usually accidentally) pressing Enter in the
+  summary field of an editor page
+* Bugfixes
+
 ### 2.0.1
 Also released as **1.17.1**.
 
