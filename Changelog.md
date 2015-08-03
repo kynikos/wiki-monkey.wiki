@@ -1,3 +1,8 @@
+### 2.0.3
+Also released as **1.17.3**.
+
+* Fix bug in FixDoubleRedirects plugin
+
 ### 2.0.2
 Also released as **1.17.2**.
 
