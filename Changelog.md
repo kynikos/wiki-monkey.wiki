@@ -1,3 +1,12 @@
+### 2.0.4
+Also released as **1.17.4**.
+
+* Hide rollback links in Special:RecentChanges and Special:Contributions pages
+  (can be optionally reenabled)
+* ArchWikiQuickReport plugin: treat `%` as a special character in the edit
+  summary; substitute `%t` with the reported article's title
+* Bugfixes
+
 ### 2.0.3
 Also released as **1.17.3**.
 

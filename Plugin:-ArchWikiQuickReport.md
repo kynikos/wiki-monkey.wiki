@@ -25,7 +25,8 @@ The input field can be used to accompany the report with a note.
 You need to pass a 2-element array as the third item in the [[configuration]]
 array:
 
-1. the first element is the name of the article where there is the reports
-   table
-2. the second element is the edit summary that will be submitted when saving
-   the page
+1. The first element is the name of the article where there is the reports
+   table.
+2. The second element is the edit summary that will be submitted when saving
+   the page. `%` is treated as a special character; `%t` is substituted with
+   the reported article's title.

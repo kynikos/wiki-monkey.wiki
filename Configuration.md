@@ -26,13 +26,23 @@ main sections of Wiki Monkey's functions: "Mods" and "Plugins".
 
 Under this main key, the functions that modify MediaWiki's behavior can be
 configured: they are grouped under some keys that refer to the group of pages
-where they will work (currently only Editor pages):
+where they will work:
 
 * **Editor:**
   * `disable_edit_summary_submit_on_enter`: set to `true` to suppress the
     default browser behavior of saving a page when, usually accidentally,
     pressing Enter in the Summary field of an editor page; set to `false` to
     preserve the default functionality.
+
+* **RecentChanges:**
+  * `hide_rollback_links`: set to `true` to hide the rollback links to avoid
+    involuntary clicking on them; set to `false` to preserve the default
+    functionality.
+
+* **Contributions:**
+  * `hide_rollback_links`: set to `true` to hide the rollback links to avoid
+    involuntary clicking on them; set to `false` to preserve the default
+    functionality.
 
 ### Plugins
 
