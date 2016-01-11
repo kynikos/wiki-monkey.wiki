@@ -1,3 +1,17 @@
+### 2.0.6
+Also released as **1.17.6**.
+
+* Bugfixes
+
+### 2.0.5
+Also released as **1.17.5**.
+
+* Allow defining a CSS rule for the section heading index numbers
+  (`heading_number_style` General mod)
+* Optionally have editor pages scroll to the title heading
+  (`scroll_to_first_heading` Editor mod)
+* Bugfixes
+
 ### 2.0.4
 Also released as **1.17.4**.
 

@@ -28,11 +28,17 @@ Under this main key, the functions that modify MediaWiki's behavior can be
 configured: they are grouped under some keys that refer to the group of pages
 where they will work:
 
+* **General**
+  * `heading_number_style`: use a string to define a CSS rule to apply to the
+    index number of section headings; set to `false` to disable the feature.
+
 * **Editor:**
   * `disable_edit_summary_submit_on_enter`: set to `true` to suppress the
     default browser behavior of saving a page when, usually accidentally,
     pressing Enter in the Summary field of an editor page; set to `false` to
     preserve the default functionality.
+  * `scroll_to_first_heading`: set to `true` to make an editor page scroll
+    automatically to the title heading after opening it.
 
 * **RecentChanges:**
   * `hide_rollback_links`: set to `true` to hide the rollback links to avoid
