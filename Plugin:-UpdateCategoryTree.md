@@ -14,7 +14,7 @@ You can choose the Table of Contents you want to update from the select menu.
 
 ## Configuration
 
-You need to pass a 2-element array as the third argument in the
+You need to pass a 3-element array as the third argument in the
 [[configuration]] array:
 
 1. the first element can be:
@@ -36,3 +36,5 @@ You need to pass a 2-element array as the third argument in the
      2. the language tag for the category tree to update
 2. the second element is the edit summary that will be submitted when saving
    the page
+3. the third element is a boolean value that defines whether the "also in"
+   links are shown for the root category

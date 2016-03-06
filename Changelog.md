@@ -1,3 +1,10 @@
+### 2.0.7
+Also released as **1.17.7**.
+
+* The UpdateCategoryTree plugin does not show hidden categories in "also in"
+  lists anymore; a new boolean option has been added to its configuration, as
+  the third parameter, see [[Plugin: UpdateCategoryTree#configuration]]
+
 ### 2.0.6
 Also released as **1.17.6**.
 
