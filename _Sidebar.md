@@ -4,5 +4,5 @@
 * [[Configuration]]
 * [[Changelog]]
 * [[Troubleshooting]]
-* [[Plugin development]]
+* [[Development]]
 * [[API]]

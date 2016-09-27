@@ -1,8 +1,31 @@
-This is a tutorial explaining how to develop plugins for Wiki Monkey.
+**WORK IN PROGRESS/OUT OF DATE: if you want to contribute or develop a plugin,
+just submit a bug requesting to update/complete this page ;) I'll be pleased to
+help you as soon as possible!**
 
-**WORK IN PROGRESS: if you want to develop a plugin just submit a bug
-requesting to complete this tutorial ;) I'll be pleased to help you as soon as
-possible!**
+## Development dependencies
+
+[lib.js.generic](https://github.com/kynikos/lib.js.generic)
+
+* Python/pip
+  * [invoke](https://github.com/pyinvoke/invoke)
+* Node.js/npm
+  * [jquery](https://github.com/jquery/jquery)
+  * [coffee-script](https://github.com/jashkenas/coffeescript)
+  * [browserify](https://github.com/substack/node-browserify)
+
+## Useful links
+
+* [MediaWiki API manual](http://www.mediawiki.org/wiki/API:Main_page)
+* [ArchWiki API](https://wiki.archlinux.org/api.php)
+* [Greasemonkey](http://wiki.greasespot.net/Greasemonkey_Manual)
+* [Tampermonkey](http://forum.tampermonkey.net/)
+* [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey/)
+* [Chromium](http://www.chromium.org/developers/design-documents/user-scripts)
+* [Opera](http://www.opera.com/docs/userjs/)
+
+## Plugins
+
+This is a tutorial explaining how to develop plugins for Wiki Monkey.
 
 Each plugin's code must either be put directly in the installed .user.js file,
 or saved in an external .js file, then required in the .user.js file's header
