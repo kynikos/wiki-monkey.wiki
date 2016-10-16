@@ -7,11 +7,16 @@ manually uninstall the previous version.
 
 Start by installing a user-script engine for your browser:
 
-* **Firefox**: [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)
-* **Chrome/Chromium**, **Edge**, **Safari**, **Opera Next**, **Firefox**:
-  [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-* **Opera**, **Chrome/Chromium**:
-  [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey)
+* **Greasemonkey**: [Firefox](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)
+* **Tampermonkey**:
+  [Chrome/Chromium](https://tampermonkey.net/?ext=dhdg&browser=chrome),
+  [Edge](https://tampermonkey.net/?ext=dhdg&browser=edge),
+  [Safari](https://tampermonkey.net/?ext=dhdg&browser=safari),
+  [Firefox](https://tampermonkey.net/?ext=dhdg&browser=firefox),
+  [Opera Next](https://tampermonkey.net/?ext=dhdg&browser=opera)
+* **Violentmonkey**:
+  [Opera](https://addons.opera.com/en/extensions/details/violent-monkey),
+  [Chrome/Chromium](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)
 
 Now just click on the following links for the wikis where you want to use Wiki
 Monkey, and your browser should ask you to install it:
