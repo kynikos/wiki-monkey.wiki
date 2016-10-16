@@ -1,38 +1,66 @@
 ## Installation
 
-### Firefox/Chromium/Opera
+**Note:** if updating from a **2.x** or **1.x** version, you might have to
+manually uninstall the previous version.
 
-Start by installing a user script engine for your browser:
+### With a browser user-script extension (recommended)
 
-* **Firefox:** [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)
-* **Chromium:** [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-* **Opera:** [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey)
+Start by installing a user-script engine for your browser:
+
+* **Firefox**: [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)
+* **Chrome/Chromium**, **Edge**, **Safari**, **Opera Next**, **Firefox**:
+  [Tampermonkey](https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+* **Opera**, **Chrome/Chromium**:
+  [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey)
 
 Now just click on the following links for the wikis where you want to use Wiki
 Monkey, and your browser should ask you to install it:
 
-* **ArchWiki**: [install](https://raw.github.com/kynikos/wiki-monkey/master/scripts/WikiMonkey-ArchWiki.user.js)
-* **Wikipedia**: [install](https://raw.github.com/kynikos/wiki-monkey/master/scripts/WikiMonkey-Wikipedia.user.js)
+* **ArchWiki**: [install](https://raw.github.com/kynikos/wiki-monkey/master/dist/WikiMonkey-ArchWiki.user.js)
+* **Wikipedia**: [install](https://raw.github.com/kynikos/wiki-monkey/master/dist/WikiMonkey-Wikipedia.user.js)
 
 Greasemonkey, Tampermonkey and Violentmonkey should all be able to update Wiki
 Monkey automatically, but you can double-check that automatic updates are
 enabled in the respective extensions' interfaces.
 
-### Other browsers
+### As a wiki user script
 
-It could be possible to install Wiki Monkey in other browsers in ways similar
-to one of the browsers above. If your browser only supports raw JavaScript
-files, try to use the following "standalone" versions of Wiki Monkey:
+**Note:** with this method the plugins that make cross-domain requests will not
+be available.
 
-* **ArchWiki**: [install/download](https://raw.github.com/kynikos/wiki-monkey/master/scripts/WikiMonkey-ArchWiki-standalone.user.js)
-* **Wikipedia**: [install/download](https://raw.github.com/kynikos/wiki-monkey/master/scripts/WikiMonkey-Wikipedia-standalone.user.js)
+ArchWiki and Wikipedia support
+[user scripts](https://www.mediawiki.org/wiki/Manual:Interface/JavaScript),
+just add one of the following lines to your **User:Name/common.js** page.
 
-**Note** that when using the standalone version the plugins that need
-cross-domain requests will not work, so they are disabled in the configuration.
+For **ArchWiki**:
 
-When installed in this way, Wiki Monkey will hardly be updated automatically,
-so you will have to manually check for updates periodically, or watch this
-GitHub's project.
+    mw.loader.load('https://raw.githubusercontent.com/kynikos/wiki-monkey/master/dist/WikiMonkey-ArchWiki-mw.user.js');
+
+For **Wikipedia**:
+
+    mw.loader.load('https://raw.githubusercontent.com/kynikos/wiki-monkey/master/dist/WikiMonkey-Wikipedia-mw.user.js');
+
+### As a standalone script
+
+**Note:** with this method the plugins that make cross-domain requests will not
+be available.
+
+If your browser only supports raw JavaScript files, try to use the following
+standalone versions. Wiki Monkey requires jQuery, so the following versions
+are bundled with it:
+
+* **ArchWiki**: [install/download](https://raw.github.com/kynikos/wiki-monkey/master/dist/WikiMonkey-ArchWiki-sa.user.js)
+* **Wikipedia**: [install/download](https://raw.github.com/kynikos/wiki-monkey/master/dist/WikiMonkey-Wikipedia-sa.user.js)
+
+The following versions instead do not contain jQuery, so they can be useful if
+you are including jQuery by some other means:
+
+* **ArchWiki**: [install/download](https://raw.github.com/kynikos/wiki-monkey/master/dist/WikiMonkey-ArchWiki-sa-lite.user.js)
+* **Wikipedia**: [install/download](https://raw.github.com/kynikos/wiki-monkey/master/dist/WikiMonkey-Wikipedia-sa-lite.user.js)
+
+When installed as a standalone script, Wiki Monkey will not be updated
+automatically, so you will have to manually check for updates periodically, or
+watch this GitHub's project.
 
 ## Usage
 

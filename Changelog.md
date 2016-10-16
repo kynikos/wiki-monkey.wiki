@@ -1,3 +1,20 @@
+### 3.0.0
+**All users are required to reinstall Wiki Monkey** through the new links in
+[[Getting started]].
+
+* The code has been completely translated to CoffeeScript, and a new build
+  system has been put in place to compile it to JavaScript. Note that the
+  code has not been rewritten from scratch, but only adapted, therefore many
+  parts do not take advantage of all CoffeeScript features yet.
+* Despite the radical reorganization, this version should behave exactly the
+  same as **2.0.7** to the end users, and have the same functionality (no more,
+  no less). This change will however allow quicker development of new features
+  in future versions, and easier maintenance of the existing code.
+* The **2.x** and **1.x** versions are officially deprecated and no longer
+  developed. Final **2.0.8** and **1.17.8** versions have been released, which
+  are the same as the preceeding ones, but display a message notifying about
+  their deprecation.
+
 ### 2.0.7
 Also released as **1.17.7**.
 
