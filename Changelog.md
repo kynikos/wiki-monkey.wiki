@@ -1,3 +1,6 @@
+### 3.0.1
+* Bugfixes
+
 ### 3.0.0
 **All users are required to manually reinstall Wiki Monkey** through the new
 links in [[Getting started]].
