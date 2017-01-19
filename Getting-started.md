@@ -45,6 +45,10 @@ For **Wikipedia**:
 
     mw.loader.load('https://raw.githubusercontent.com/kynikos/wiki-monkey/master/dist/WikiMonkey-Wikipedia-mw.user.js');
 
+**Note:** this may not work on all browsers, see
+[[Troubleshooting#browser-complains-about-mime-content-type-mismatch]] for a
+possible problem and its workaround.
+
 ### As a standalone script
 
 **Note:** with this method the plugins that make cross-domain requests will not
