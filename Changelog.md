@@ -1,3 +1,6 @@
+### 3.0.3
+* Bugfixes
+
 ### 3.0.2
 * ArchWiki: Changed zh-cn/tw interlanguage links to zh-hans/hant.
   Existing users may want to merge any customised settings from the "010CTzhcn"
