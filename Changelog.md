@@ -1,3 +1,6 @@
+### 3.0.4
+* Bugfixes
+
 ### 3.0.3
 * Bugfixes
 
