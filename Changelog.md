@@ -1,3 +1,6 @@
+### 3.0.5
+* Update jp wiki domain to wiki.archlinux.jp
+
 ### 3.0.4
 * Bugfixes
 
