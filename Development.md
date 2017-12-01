@@ -4,24 +4,23 @@ help you as soon as possible!**
 
 ## Development dependencies
 
-[lib.js.generic](https://github.com/kynikos/lib.js.generic)
+The dependencies are defined in `package.json`, but for the moment the
+following are also needed:
 
-* Python/pip
-  * [invoke](https://github.com/pyinvoke/invoke)
-* Node.js/npm
-  * [jquery](https://github.com/jquery/jquery)
-  * [coffee-script](https://github.com/jashkenas/coffeescript)
-  * [browserify](https://github.com/substack/node-browserify)
+* [lib.js.generic](https://github.com/kynikos/lib.js.generic)
+* [invoke](https://github.com/pyinvoke/invoke)
+
+For quick local testing, install `auxiliary/manifest.json` as a browser
+extension (in Firefox visit [about:debugging](about:debugging)).
 
 ## Useful links
 
+* [Manual:Interface/JavaScript](https://www.mediawiki.org/wiki/Manual:Interface/JavaScript)
+* [API:Client code](https://www.mediawiki.org/wiki/API:Client_code)
 * [MediaWiki API manual](http://www.mediawiki.org/wiki/API:Main_page)
 * [ArchWiki API](https://wiki.archlinux.org/api.php)
-* [Greasemonkey](http://wiki.greasespot.net/Greasemonkey_Manual)
-* [Tampermonkey](http://forum.tampermonkey.net/)
-* [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey/)
-* [Chromium](http://www.chromium.org/developers/design-documents/user-scripts)
-* [Opera](http://www.opera.com/docs/userjs/)
+* [WebExtensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions)
+* [Chrome extensions](https://developer.chrome.com/extensions)
 
 ## Plugins
 

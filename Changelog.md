@@ -1,3 +1,13 @@
+### 4.0.0
+**The Greasemonkey/Tampermonkey/Violentmonkey and standalone versions are no
+longer released.**
+
+Only the MediaWiki user-script versions are maintained, and their
+previous-version URLs are preserved, but now those scripts also have a version
+with a simplified name: existing users are encouraged to update their
+installations, as the old names may be deprecated in the future.
+See [[Getting started]] for more information.
+
 ### 3.0.5
 * Update jp wiki domain to wiki.archlinux.jp
 
