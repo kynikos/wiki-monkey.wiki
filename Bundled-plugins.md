@@ -30,8 +30,6 @@ ArchWiki-specific plugins:
 * [[Fix external links|Plugin:-ArchWikiFixLinks]]
 * [[Use code templates|Plugin:-ArchWikiNewTemplates]]
 * [[Convert summary to related|Plugin:-ArchWikiSummaryToRelated]]
-* [[Fix old AUR links|Plugin:-ArchWikiOldAURLinks]]
-* [[Update package templates|Plugin:-ArchWikiUpdatePackageTemplates]]
 
 ## Diff pages
 
@@ -39,7 +37,6 @@ Interface: [[Menu|Usage#menu-interface]]
 
 These plugins base their actions on diff pages.
 
-* [[Quick report|Plugin:-ArchWikiQuickReport]] (ArchWiki-specific)
 
 ## List pages
 
@@ -67,8 +64,6 @@ Generic plugins:
 
 ArchWiki-specific plugins:
 
-* [[Replace old-style direct AUR package links with Template:AUR|Plugin:-ArchWikiOldAURLinks]]
-* [[Check packages linked with Pkg/AUR templates and possibly update them|Plugin:-ArchWikiUpdatePackageTemplates]]
 
 ## Special pages
 
