@@ -1,4 +1,4 @@
-* [[Getting started]]
+* [[Home]]
 * [[Usage]]
 * [[Bundled plugins]]
 * [[Configuration]]
