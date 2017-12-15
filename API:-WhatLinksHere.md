@@ -1,2 +1,0 @@
-* isWhatLinksHerePage()
-* getTitle()

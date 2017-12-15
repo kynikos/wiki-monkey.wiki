@@ -1,8 +1,0 @@
-* logHidden(text)
-* logJson(component, data)
-* logDebug(text)
-* logInfo(text)
-* logWarning(text)
-* logError(text)
-* linkToPage(url, anchor)
-* linkToWikiPage(title, anchor)

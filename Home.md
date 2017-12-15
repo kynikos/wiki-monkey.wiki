@@ -9,4 +9,3 @@ functionality.
 * [[Changelog]]
 * [[Troubleshooting]]
 * [[Development]]
-* [[API]]

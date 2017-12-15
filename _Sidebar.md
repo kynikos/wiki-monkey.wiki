@@ -5,4 +5,3 @@
 * [[Changelog]]
 * [[Troubleshooting]]
 * [[Development]]
-* [[API]]

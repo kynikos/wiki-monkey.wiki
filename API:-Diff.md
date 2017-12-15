@@ -1,1 +1,0 @@
-* getEndTimestamp(call, callArgs)
