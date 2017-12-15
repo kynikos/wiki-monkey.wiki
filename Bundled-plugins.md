@@ -16,11 +16,11 @@ Monkey's interface.**
 
 Generic plugins:
 
-* [[Fix section links|Plugin:-FixFragments]]
 * [[Expand contractions|Plugin:-ExpandContractions]]
+* [[Fix section links|Plugin:-FixFragments]]
+* [[Fix external section links|Plugin:-FixLinkFragments]]
 * [[Squash multiple line breaks|Plugin:-MultipleLineBreaks]]
 * [[RegExp substitution|Plugin:-SimpleReplace]]
-* [[Fix external section links|Plugin:-FixLinkFragments]]
 * [[Sync interlanguage links|Plugin:-SynchronizeInterlanguageLinks]]
 
 ArchWiki-specific plugins:
@@ -56,14 +56,9 @@ take into consideration particular cases that should be exempted or treated in
 a different manner. Also remember to examine the messages in the log at the
 bottom of Wiki Monkey's interface.**
 
-Generic plugins:
-
-* [[RegExp substitution|Plugin:-SimpleReplace]]
 * [[Fix links to specific sections of the target article|Plugin:-FixBacklinkFragments]]
+* [[RegExp substitution|Plugin:-SimpleReplace]]
 * [[Synchronize interlanguage links|Plugin:-SynchronizeInterlanguageLinks]]
-
-ArchWiki-specific plugins:
-
 
 ## Special pages
 
@@ -72,8 +67,9 @@ Interface: [[Menu|Usage#menu-interface]]
 These plugins just execute generic automatic functions and can be used from
 *Special:SpecialPages*.
 
-* [[Update category tree|Plugin:-UpdateCategoryTree]]
 * [[Fix double redirects|Plugin:-FixDoubleRedirects]]
+* [[Update category tree|Plugin:-UpdateCategoryTree]]
+* [[Sort staff contacts|Plugin:-ArchWikiSortContacts]] (ArchWiki-specific)
 
 ## Recent Changes and New Pages
 
