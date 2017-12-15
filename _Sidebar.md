@@ -4,4 +4,4 @@
 * [[Configuration]]
 * [[Changelog]]
 * [[Troubleshooting]]
-* [[Development]]
+* [[Contributions]]

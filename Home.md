@@ -8,4 +8,4 @@ functionality.
 * [[Configuration]]
 * [[Changelog]]
 * [[Troubleshooting]]
-* [[Development]]
+* [[Contributions]]

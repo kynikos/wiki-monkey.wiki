@@ -10,8 +10,14 @@ following are also needed:
 * [lib.js.generic](https://github.com/kynikos/lib.js.generic)
 * [invoke](https://github.com/pyinvoke/invoke)
 
-For quick local testing, install `auxiliary/manifest.json` as a browser
-extension (in Firefox visit [about:debugging](about:debugging)).
+For quick local testing use the `auxiliary/WikiMonkey-local.js` script:
+
+    $.getScript('https://localhost:8080/auxiliary/WikiMonkey-local.js').done(function() { wikimonkey() });
+
+You can build just that instead of all the scripts with `npm run build`, then
+serve it locally with `npm run serve`, but you will need to run
+`npm run serve-gencert` the first time in order to generate the SSL
+certificate.
 
 ## Useful links
 
@@ -19,8 +25,14 @@ extension (in Firefox visit [about:debugging](about:debugging)).
 * [API:Client code](https://www.mediawiki.org/wiki/API:Client_code)
 * [MediaWiki API manual](http://www.mediawiki.org/wiki/API:Main_page)
 * [ArchWiki API](https://wiki.archlinux.org/api.php)
-* [WebExtensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions)
-* [Chrome extensions](https://developer.chrome.com/extensions)
+
+## API
+
+Wiki Monkey's API is not documented yet: although the situation will be
+improved over time, if you need information about a particular function, or if
+you want to know what function you should use in order to make your plugin
+work, just ask a question in the
+[issue tracker](https://github.com/kynikos/wiki-monkey/issues).
 
 ## Plugins
 
