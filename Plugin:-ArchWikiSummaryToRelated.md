@@ -5,7 +5,9 @@ will have to finish the conversion manually.
 See also
 [ArchWiki - Help_talk:Style/Article_summary_templates#Deprecation_of_summaries_and_overviews](https://wiki.archlinux.org/index.php/Help_talk:Style/Article_summary_templates#Deprecation_of_summaries_and_overviews).
 
-## Configuration
+The plugin is disabled by default.
 
-This plugin cannot be customised, so you will have to set a `null` value as the
-third item in the [[configuration]] array.
+## Configuration options and default values
+
+* `enabled`: `false`
+* `editor_menu`: `["Text plugins", "Convert summary to related"]`

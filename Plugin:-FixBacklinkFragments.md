@@ -4,7 +4,9 @@ of a target article which can be specified through a text field.
 This plugin also supports Template:Related and Template:Related2 in the
 [ArchWiki](https://wiki.archlinux.org/).
 
-## Configuration
+## Configuration options and default values
 
-The third item in the [[configuration]] array must be a string that will be
-used as the edit summary when saving a page.
+* `enabled`: `true`
+* `option_label`: `"Fix links to specific sections of a target page"`
+* `edit_summary`: `"fix links to specific sections"`
+  The string that will be used as the edit summary when saving a page.

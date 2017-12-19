@@ -3,5 +3,4 @@
 * [[Bundled plugins]]
 * [[Configuration]]
 * [[Changelog]]
-* [[Troubleshooting]]
-* [[Contributions]]
+* [[Contributing]]

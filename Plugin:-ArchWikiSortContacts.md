@@ -3,16 +3,33 @@ of specifically-formatted user lists.
 
 The plugin is disabled by default.
 
-## Configuration
+## Configuration options and default values
 
-You need to pass a 5-element array as the third item in the [[configuration]]
-array:
+* `enabled`: `false`
+* `special_menu`: `["Sort staff contacts"]`
+* `edit_summary`: `"automatically sort list according to recent activity"`
+  The edit summary that will be submitted when saving the page.
+* `pages`: `[` see below `]`
 
-1. The first element is the name of the article where there is the user list.
-2. The second element is the number of days to consider when counting the
-   users' edits.
-3. The third element is the minimum number of edits that have to have been done
-   in the chosen period for a user to be considered active.
-4. The fourth element is the string that introduces inactive users.
-5. The fifth element is the edit summary that will be submitted when saving
-   the page.
+### Pages
+
+An array of objects.
+
+ArchWiki:Administrators:
+* `title`: `"ArchWiki:Administrators"`
+  The name of the article where there is the user list.
+* `recent_days`: `30`
+  The number of days to consider when counting the users' edits.
+* `inactive_limit`: `30`
+  The minimum number of edits that have to have been done
+  in the chosen period for a user to be considered active.
+* `inactive_message`: `"The following Administrators are currently
+  einactive (less than 30 edits in the last 30 days):"`
+  The string that introduces inactive users.
+
+ArchWiki:Maintainers:
+* `title`: `"ArchWiki:Maintainers"`
+* `recent_days`: `30`
+* `inactive_limit`: `10`
+* `inactive_message`: `"The following Maintainers are currently
+  inactive (less than 10 edits in the last 30 days):"`

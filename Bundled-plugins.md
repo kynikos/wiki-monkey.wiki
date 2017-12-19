@@ -37,6 +37,7 @@ Interface: [[Menu|Usage#menu-interface]]
 
 These plugins base their actions on diff pages.
 
+* [[Save talk|Plugin:-ArchWikiSaveTalk]] (ArchWiki-specific)
 
 ## List pages
 

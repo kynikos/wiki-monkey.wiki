@@ -4,7 +4,7 @@ broken, displaying warnings for links that cannot be fixed automatically.
 It also supports Template:Related and Template:Related2 in the
 [ArchWiki](https://wiki.archlinux.org/).
 
-## Configuration
+## Configuration options and default values
 
-This plugin cannot be customised, so you will have to set a `null` value as the
-third item in the [[configuration]] array.
+* `enabled`: `true`
+* `editor_menu`: `["Query plugins", "Fix external section links"]`

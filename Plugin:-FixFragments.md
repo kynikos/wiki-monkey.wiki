@@ -1,7 +1,7 @@
 This plugin checks links to sections of the same article and tries to fix them
 if broken, displaying warnings for links that cannot be fixed automatically.
 
-## Configuration
+## Configuration options and default values
 
-This plugin cannot be customised, so you will have to set a `null` value as the
-third item in the [[configuration]] array.
+* `enabled`: `true`
+* `editor_menu`: `["Text plugins", "Fix section links"]`

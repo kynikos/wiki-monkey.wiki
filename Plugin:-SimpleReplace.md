@@ -13,7 +13,8 @@ both in editor pages and in the bot interface.
 * *Summary*: used only by the bot, this is the edit summary that will be
   submitted when saving the modified article
 
-## Configuration
+## Configuration options and default values
 
-This plugin cannot be customised, so you will have to set a `null` value as the
-third item in the [[configuration]] array.
+* `enabled`: `true`
+* `editor_menu`: `["RegExp substitution"]`
+* `option_label`: `"RegExp substitution"`

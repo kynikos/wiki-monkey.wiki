@@ -1,12 +1,22 @@
 ### 4.0.0
 **The Greasemonkey/Tampermonkey/Violentmonkey and standalone versions are no
-longer released.**
+longer released.** All users of these versions are required to manually
+reinstall Wiki Monkey as instructed in [[Home]].
 
-Only the MediaWiki user-script versions are maintained, and their
-previous-version URLs are preserved, but now those scripts also have a version
+* Only the MediaWiki user-script versions are maintained, and their
+3.x.x URLs are preserved, but now those scripts also have a version
 with a simplified name: existing users are encouraged to update their
 installations, as the old names may be deprecated in the future.
-See [[Home]] for more information.
+* Added an automatic upgrade system for MediaWiki user scripts.
+* The configuration system has been completely rewritten, and the old
+  configuration will need to be manually merged into the new system as
+  desired; users will be shown a reminder with the option to export or
+  definitively delete the old configuration data.
+* Alternative configuration schemes are no longer provided in the repository.
+* Some plugins have been deprecated because obsolete; others have been
+  disabled by default
+* Cross-origin HTTP requests are no longer supported, and the plugins making
+  use of them have been deprecated.
 
 ### 3.0.5
 * Update jp wiki domain to wiki.archlinux.jp

@@ -6,7 +6,7 @@ In the [ArchWiki](https://wiki.archlinux.org/) it complies with
 **Note:** Multiple empty lines can sometimes be found inside code samples: in
 these cases you will have to restore them manually.
 
-## Configuration
+## Configuration options and default values
 
-This plugin cannot be customised, so you will have to set a `null` value as the
-third item in the [[configuration]] array.
+* `enabled`: `true`
+* `editor_menu`: `["Text plugins", "Squash multiple line breaks"]`

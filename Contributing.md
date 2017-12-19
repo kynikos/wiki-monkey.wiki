@@ -10,14 +10,13 @@ following are also needed:
 * [lib.js.generic](https://github.com/kynikos/lib.js.generic)
 * [invoke](https://github.com/pyinvoke/invoke)
 
-For quick local testing use the `auxiliary/WikiMonkey-local.js` script:
-
-    $.getScript('https://localhost:8080/auxiliary/WikiMonkey-local.js').done(function() { wikimonkey() });
-
-You can build just that instead of all the scripts with `npm run build`, then
-serve it locally with `npm run serve`, but you will need to run
+For quick local testing use the `auxiliary/WikiMonkey-local.js` script.
+You can build just that instead of all the scripts with `npm run build`,
+then serve it locally with `npm run serve`, but you will need to run
 `npm run serve-gencert` the first time in order to generate the SSL
-certificate.
+certificate. Finally install it with:
+
+    mw.loader.load('https://localhost:8080/auxiliary/WikiMonkey-local.js');
 
 ## Useful links
 

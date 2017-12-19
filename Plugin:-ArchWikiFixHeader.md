@@ -8,7 +8,7 @@ and reorder the elements in the header of the article, as defined in
 
 It also displays warnings for mistakes that cannot be fixed automatically.
 
-## Configuration
+## Configuration options and default values
 
-This plugin cannot be customised, so you will have to set a `null` value as the
-third item in the [[configuration]] array.
+* `enabled`: `true`
+* `editor_menu`: `["Text plugins", "Fix header"]`

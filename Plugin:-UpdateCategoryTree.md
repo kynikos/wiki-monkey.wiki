@@ -12,29 +12,34 @@ You cannot update a Table of Contents whose most recent revision is less than
 
 You can choose the Table of Contents you want to update from the select menu.
 
-## Configuration
+## Configuration options and default values
 
-You need to pass a 3-element array as the third argument in the
-[[configuration]] array:
+* `enabled`: `false`
+* `special_menu`: `["Update category trees"]`
+* `edit_summary`: `"automatic update"`
+  The edit summary that will be submitted when saving the page.
+* `show_root_also_in`: `false`
+  A boolean value that defines whether the "also in" links are shown for the
+  root category.
+* `pages`: `[]`
+  An array of plain objects whose keys are language tags and whose values are
+  plain objects with these keys:
+  * `page`: the title of the language's category-tree page.
+  * `root`: the title of the associated root category.
+  * `alsoIn`: the translation of "also in" for the language.
+  * `indentType`: the character to be used for indenting the entries; usually
+    one of "\*", "#" or ":".
+  * `replace`: an array for replacing the alternative text of category links;
+    its values are the pattern of the regular expression, the flags of the
+    regular expression and the new string.
+  * `keepAltName`: boolean, if there is already a link to a particular
+    category, preserve its alternative name.
+  * `showIndices`: boolean, use hardcoded indices and sub-indices.
+  * `rightToLeft`: boolean, adapt for right-to-left scripts.
 
-1. the first element can be:
-   * either an object literal whose items are:
-     * *root*: the title of the associated root category
-     * *alsoIn*: the translation of "also in" for the language
-     * *indentType*: the character to be used for indenting the entries; usually
-       one of "*", "#" or ":"
-     * *replace*: an array for replacing the alternative text of category links;
-       its values are the pattern of the regular expression, the flags of the
-       regular expression and the new string
-     * *keepAltName*: boolean, if there is already a link to a particular
-       category, preserve its alternative name
-     * *showIndices*: boolean, use hardcoded indices and sub-indices
-     * *rightToLeft*: boolean, adapt for right-to-left scripts
-   * or a 2-item array whose items are:
-     1. the name of a database of category tree pages; the only currently
-       built-in database name is "ArchWiki"
-     2. the language tag for the category tree to update
-2. the second element is the edit summary that will be submitted when saving
-   the page
-3. the third element is a boolean value that defines whether the "also in"
-   links are shown for the root category
+On ArchWiki:
+* `pages`: `["ar", "cs", "cs", "da", "el", "en", "es", "he", "hr", "hu",
+             "id", "it", "ko", "lt", "nl", "pl", "pt", "ru", "sk", "sr",
+             "th", "tr", "uk", "zh-hans", "zh-hant"]`
+  Using a language-tag string as an item, the plugin will use ArchWiki's
+  default configuration for the corresponding language's category tree page.

@@ -13,7 +13,7 @@ This [ArchWiki](https://wiki.archlinux.org/)-specific plugin tries to:
 
 It also displays warnings for links that cannot be fixed automatically.
 
-## Configuration
+## Configuration options and default values
 
-This plugin cannot be customised, so you will have to set a `null` value as the
-third item in the [[configuration]] array.
+* `enabled`: `true`
+* `editor_menu`: `["Text plugins", "Fix external links"]`
