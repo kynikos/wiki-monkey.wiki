@@ -6,7 +6,8 @@ and reorder the elements in the header of the article, as defined in
 * categories
 * interlanguage links
 
-It also displays warnings for mistakes that cannot be fixed automatically.
+It also displays warnings for mistakes that cannot be fixed automatically, for
+example the lack of a category.
 
 ## Configuration options and default values
 

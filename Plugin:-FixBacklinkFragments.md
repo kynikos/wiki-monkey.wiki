@@ -1,7 +1,8 @@
 Bot plugin that checks and tries to fix any broken links to specific sections
 of a target article which can be specified through a text field.
+In `Special:WhatLinksHere` pages the target defaults to the linked page.
 
-This plugin also supports Template:Related and Template:Related2 in the
+This plugin also supports `Template:Related` and `Template:Related2` in the
 [ArchWiki](https://wiki.archlinux.org/).
 
 ## Configuration options and default values
