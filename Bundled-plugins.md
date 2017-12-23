@@ -29,7 +29,6 @@ ArchWiki-specific plugins:
 * [[Fix headings|Plugin:-ArchWikiFixHeadings]]
 * [[Fix external links|Plugin:-ArchWikiFixLinks]]
 * [[Use code templates|Plugin:-ArchWikiNewTemplates]]
-* [[Convert summary to related|Plugin:-ArchWikiSummaryToRelated]]
 
 ## Diff pages
 
