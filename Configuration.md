@@ -45,9 +45,6 @@ mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v4.0.0/dist/WikiM
 * `scroll_to_first_heading`: `false`
   Set to `true` to make an editor page scroll automatically to the title
   heading after opening it.
-* `heading_number_style`: `false`
-  Use a string to define a CSS rule to apply to the index number of section
-  headings; set to `false` to disable the feature.
 
 ## Plugin options
 
