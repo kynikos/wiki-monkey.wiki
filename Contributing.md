@@ -8,18 +8,19 @@ The dependencies are defined in `package.json`, but for the moment the
 following are also needed:
 
 * [lib.js.generic](https://github.com/kynikos/lib.js.generic)
-* [invoke](https://github.com/pyinvoke/invoke)
 
 For quick local testing use the `auxiliary/WikiMonkey-local.js` script.
-You can build just that instead of all the scripts with `npm run build`,
-then serve it locally with `npm run serve`, but you will need to run
-`npm run serve-gencert` the first time in order to generate the SSL
+You can build just that instead of all the scripts with `cake build`,
+then serve it locally with `cake serve`, but you will need to run
+`cake serve-gencert` the first time in order to generate the SSL
 certificate. Finally install it with:
 
     mw.loader.load('https://localhost:8080/auxiliary/WikiMonkey-local.js');
 
 ## Useful links
 
+* [API Documentation](https://doc.wikimedia.org/mediawiki-core/master/js/)
+* [ResourceLoader/Core_modules](https://www.mediawiki.org/wiki/ResourceLoader/Core_modules)
 * [Manual:Interface/JavaScript](https://www.mediawiki.org/wiki/Manual:Interface/JavaScript)
 * [API:Client code](https://www.mediawiki.org/wiki/API:Client_code)
 * [MediaWiki API manual](http://www.mediawiki.org/wiki/API:Main_page)
