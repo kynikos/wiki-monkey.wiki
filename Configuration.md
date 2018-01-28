@@ -16,24 +16,27 @@ wikiMonkeyConfig = {
               plugin_option1: value}
     PluginB: {enabled: false}
 }
-mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v4.0.0/dist/WikiMonkey-ArchWiki.js');
+mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v4.1.0/dist/WikiMonkey-ArchWiki.min.js');
 ```
 
 ## Global options
 
 * `default_bot_plugin`: `"SimpleReplace"`
-  This is the name of the plugin to select by default in the bot interface.
+  The name of the plugin to select by default in the bot interface.
   Set to `null` to use the first option.
 * `default_recentchanges_plugin`: `null`
-  This is the name of the plugin to select by default in the RecentChanges
-  page. Set to `null` to use the first option.
+  The name of the plugin to select by default in the RecentChanges page.
+  Set to `null` to use the first option.
 * `default_newpages_plugin`: `null`
-  This is the name of the plugin to select by default in the NewPages page.
+  The name of the plugin to select by default in the NewPages page.
   Set to `null` to use the first option.
 * `update_check_wdays`: `[6]`
   This array defines what day(s) of the week Wiki Monkey should check for the
   release of a new version (0-Sunday to 6-Saturday). See [[Home#updates]]
   for more information on version update automation.
+* `update_check_branch`: `master`
+  The name of the branch in the upstream repository where to read the latest
+  version number (do not change this value unless you know what you are doing).
 * `hide_rollback_links`: `true`
   Set to `true` to hide the rollback links in User Contributions and
   RecentChanges pages, to avoid involuntary clicking on them; set to `false`

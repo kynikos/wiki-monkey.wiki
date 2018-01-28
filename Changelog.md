@@ -1,3 +1,11 @@
+### 4.1.0
+* Wiki Monkey is now also distributed in a minified version, just change the
+  script's extension from `.js` to `.min.js`; see [[Home]] for details.
+* Removed the obsolete ArchWikiSummaryToRelated plugin.
+* Remove the `heading_number_style` option.
+* Bugfixes
+* Several code improvements and rewritings.
+
 ### 4.0.0
 **The Greasemonkey/Tampermonkey/Violentmonkey and standalone versions are no
 longer released.** All users of these versions are required to manually
