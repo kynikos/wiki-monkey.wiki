@@ -16,7 +16,7 @@ wikiMonkeyConfig = {
               plugin_option1: value}
     PluginB: {enabled: false}
 }
-mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v4.1.0/dist/WikiMonkey-ArchWiki.min.js');
+mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v4.2.0/dist/WikiMonkey-ArchWiki.min.js');
 ```
 
 ## Global options
@@ -24,12 +24,20 @@ mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v4.1.0/dist/WikiM
 * `default_bot_plugin`: `"SimpleReplace"`
   The name of the plugin to select by default in the bot interface.
   Set to `null` to use the first option.
-* `default_recentchanges_plugin`: `null`
+* `default_recentchanges_plugin`: `"ArchWikiRCFilter"`
   The name of the plugin to select by default in the RecentChanges page.
   Set to `null` to use the first option.
-* `default_newpages_plugin`: `null`
+* `default_recentchanges_plugin_autoexecute`: `true`
+  Set to `true` to have the default RecentChanges filter applied automatically
+  as the page is loaded; set to `false` to let the user apply the filter
+  manually.
+* `default_newpages_plugin`: `"ArchWikiNPFilter"`
   The name of the plugin to select by default in the NewPages page.
   Set to `null` to use the first option.
+* `default_newpages_plugin_autoexecute`: `true`
+  Set to `true` to have the default NewPages filter applied automatically
+  as the page is loaded; set to `false` to let the user apply the filter
+  manually.
 * `update_check_wdays`: `[6]`
   This array defines what day(s) of the week Wiki Monkey should check for the
   release of a new version (0-Sunday to 6-Saturday). See [[Home#updates]]

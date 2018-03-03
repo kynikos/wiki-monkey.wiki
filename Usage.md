@@ -78,3 +78,7 @@ the other bot**.
 A select menu will let you choose one of the installed filters; the "Apply
 filter" button applies it; the "Show log" checkbox can be used to show or hide
 the log, which is hidden by default.
+
+By default Wiki Monkey applies the default filter as soon as the page is ready;
+in this case the filter interface starts hidden if the plugin does not have
+an options panel.

@@ -1,3 +1,8 @@
+### 4.2.0
+* The default RecentChanges and NewPages filters are applied automatically as
+  the page is loaded; this behavior can be changed in the [[configuration]].
+* Started migrating the application to Vue.js.
+
 ### 4.1.0
 * Wiki Monkey is now also distributed in a minified version, just change the
   script's extension from `.js` to `.min.js`; see [[Home]] for details.
