@@ -1,3 +1,6 @@
+### 4.2.1
+* Bugfix.
+
 ### 4.2.0
 * The default RecentChanges and NewPages filters are applied automatically as
   the page is loaded; this behavior can be changed in the [[configuration]].
