@@ -1,7 +1,64 @@
-Wiki Monkey can be configured by placing an optional `wikiMonkeyConfig`
-object **before** the `mw.loader.load()` line in your
-*User:Example/common.js* page. The object's variable name can alternatively be
-spelled `wikimonkey_config`.
+Wiki Monkey is initialized by reading its configuration from several sources in
+the following cascading order, i.e. the values set by each source override
+those set by all the preceding:
+
+* [Defaults](#defaults)
+* [From server](#from-server) (only with the server-aided version)
+* [localStorage](#localstorage)
+* [User script](#user-script)
+
+The current configuration can be inspected and managed from the **about** tab
+of the [[Main WM menu|Usage#main-wm-menu]].
+
+## Defaults
+
+These are the configuration values hard-coded in the application.
+
+## From server
+
+If using the [[Client version]], the next location where configuration values
+are sourced is a JSON file whose path is specified by the `--client-conf`
+(command line) or `client_conf` (server configuration file) options in the
+[[server configuration|Client version#server-configuration]].
+
+The structure of the JSON file is the same as that required by the
+[localStorage](#localstorage) source.
+
+## localStorage
+
+Both the [[Client version]] and the [[Standalone version]] at this stage can
+source configuration values from an optional JSON object stored in the
+browser's *localStorage*. A JSON file can be imported from the **about** tab
+of the [[Main WM menu|Usage#main-wm-menu]].
+
+The JSON file must be structured as an object whose root keys are either
+`#default` or a wiki User name. Each of these keys maps to a configuration
+object structured as required by the [User script](#user-script) source.
+The configuration object stored under the `#default` key applies to all users;
+the User name keys can be used to set user-specific configurations.
+
+For example:
+
+```
+{
+  "#default": {
+    "global_option1": "value",
+    "PluginA": {
+      "enabled": true,
+      "plugin_option1": "value"
+    },
+  },
+  "MyUserName": {
+    "global_option1": "overriding_value"
+  }
+}
+```
+
+## User script
+
+Both the [[Client version]] and the [[Standalone version]] finally look for an
+optional `wikiMonkeyConfig` object which must be defined **before** the
+`mw.loader.load()` line in your *User:Example/common.js* page.
 
 The configuration object's key-value pairs are either global configuration
 options, or a plugin name and its specific configuration keys.
@@ -13,10 +70,10 @@ wikiMonkeyConfig = {
     global_option1: value,
     global_option2: other_value,
     PluginA: {enabled: true,
-              plugin_option1: value}
+              plugin_option1: value},
     PluginB: {enabled: false}
 }
-mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v4.2.2/dist/WikiMonkey-ArchWiki.min.js');
+mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.0.0/dist/WikiMonkey-ArchWiki.min.js');
 ```
 
 ## Global options
@@ -38,10 +95,14 @@ mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v4.2.2/dist/WikiM
   Set to `true` to have the default NewPages filter applied automatically
   as the page is loaded; set to `false` to let the user apply the filter
   manually.
+* `default_all_plugins_disabled`: `false`
+  Set to `true` to configure all plugins as disabled by default, thus allowing
+  to explicitly enable one by one only those that are required.
 * `update_check_wdays`: `[6]`
   This array defines what day(s) of the week Wiki Monkey should check for the
-  release of a new version (0-Sunday to 6-Saturday). See [[Home#updates]]
-  for more information on version update automation.
+  release of a new version (0-Sunday to 6-Saturday).
+  See [[Client version#updates]] and [[Standalone version#updates]] for more
+  information on version update automation.
 * `update_check_branch`: `master`
   The name of the branch in the upstream repository where to read the latest
   version number (do not change this value unless you know what you are doing).
@@ -79,3 +140,14 @@ Some options are shared by all or multiple plugins:
   Used by bot plugins as their option's label in the plugin selector.
 * `filter_label`
   Used by filter plugins as their option's label in the plugin selector.
+
+## Automatic/manual launch
+
+Instead of starting automatically at every page load, Wiki Monkey can be set to
+only start after manually clicking a simple "WM" link at the top of the page.
+
+When automatic launch is disabled, the application does not even read its
+configuration until the "WM" link is manually followed, therefore this mode
+cannot be configured together with the other options, but it must be switched
+directly from the dedicated entry in **about** tab of the
+[[Main WM menu|Usage#main-wm-menu]].

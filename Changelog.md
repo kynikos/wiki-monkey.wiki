@@ -1,3 +1,47 @@
+### 5.0.0
+This was designed to be a backwards-compatible major release, however the whole
+code has been restructured and rewritten in ES6 (mostly decaffeinated, so it is
+not taking advantage of all the ES6 features yet, especially the plugins).
+
+* Each page and section now has
+  [[specific commands|Usage#pagesection-commands]] next to the headings: the
+  basic ones simply provide 1) a link to scroll to the top of the page (useful
+  when lazily browsing with one hand on the mouse, but also to copy the full
+  url without having to focus the address bar), and 2) a link to each section
+  especially useful to copy the full url with the fragment identifier. The
+  top-page commands also include a "WM" link to open Wiki Monkey's special
+  menu. The "edit" links for each section are renamed as simply "e".
+* Each page and section has commands to copy ready-to-paste internal links to
+  the clipboard.
+* The application can be used with a dedicated database server that offers
+  advanced functionality, see [[Client version]].
+* The main functionality currently available with the server component is a
+  system to save [[bookmarks|Plugin:-Bookmarks]] to pages and sections, with
+  the ability to write notes and schedule due dates.
+* There is a new special "about" page accessible from the
+  [[Main WM menu|Usage#main-wm-menu]] that allows
+  inspecting the current configuration and executing some maintenance
+  operations.
+* Besides the ability to configure the application with a `wikiMonkeyConfig`
+  variable in the User's `common.js` page, now [[Configuration]] options can
+  also be imported and stored in the browser's localStorage, and, if using the
+  server, they can be loaded from files in the system's `$XDG_CONFIG_HOME`,
+  usually `~/.config/wiki-monkey/server.conf` and
+  `~/.config/wiki-monkey/client.json`.
+* Instead of starting automatically at every page load, the application can be
+  set to only start after manually clicking a simple "WM" link at the top of
+  the page, see [[Configuration#automaticmanual-launch]].
+* There is a new `default_all_plugins_disabled`
+  [[option|Configuration#global-options]] that sets all plugins as
+  disabled by default, thus allowing to explicitly enable only those that are
+  required.
+* The ArchWikiSaveTalk plugin was removed as obsoleted by the new bookmarks
+  system.
+* The already long obsoleted `WikiMonkey-ArchWiki-mw.user.js` and
+  `WikiMonkey-Wikipedia-mw.user.js` script paths have been completely
+  removed (this is the only expected backwards-incompatible change which
+  however only affects old installations that were never updated).
+
 ### 4.2.2
 * Bugfix.
 
@@ -14,7 +58,7 @@
   script's extension from `.js` to `.min.js`; see [[Home]] for details.
 * Removed the obsolete ArchWikiSummaryToRelated plugin.
 * Remove the `heading_number_style` option.
-* Bugfixes
+* Bugfixes.
 * Several code improvements and rewritings.
 
 ### 4.0.0
@@ -33,7 +77,7 @@ installations, as the old names may be deprecated in the future.
   definitively delete the old configuration data.
 * Alternative configuration schemes are no longer provided in the repository.
 * Some plugins have been deprecated because obsolete; others have been
-  disabled by default
+  disabled by default.
 * Cross-origin HTTP requests are no longer supported, and the plugins making
   use of them have been deprecated.
 
@@ -41,10 +85,10 @@ installations, as the old names may be deprecated in the future.
 * Update jp wiki domain to wiki.archlinux.jp
 
 ### 3.0.4
-* Bugfixes
+* Bugfixes.
 
 ### 3.0.3
-* Bugfixes
+* Bugfixes.
 
 ### 3.0.2
 * ArchWiki: Changed zh-cn/tw interlanguage links to zh-hans/hant.
@@ -54,7 +98,7 @@ installations, as the old names may be deprecated in the future.
   "010CTzhtw" entries, which are now ignored.
 
 ### 3.0.1
-* Bugfixes
+* Bugfixes.
 
 ### 3.0.0
 **All users are required to manually reinstall Wiki Monkey** through the new
@@ -83,7 +127,7 @@ Also released as **1.17.7**.
 ### 2.0.6
 Also released as **1.17.6**.
 
-* Bugfixes
+* Bugfixes.
 
 ### 2.0.5
 Also released as **1.17.5**.

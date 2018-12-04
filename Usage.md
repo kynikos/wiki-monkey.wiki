@@ -1,9 +1,32 @@
-Wiki Monkey's functions are provided by [[plugins|Bundled plugins]] which can
-be operated within some particular pages in the wiki. In addition, some
-[[modifications|Configuration#global-options]] to MediaWiki's interface are
-installed.
+Wiki Monkey's functions are provided by the core scripts and several
+[[plugins|Bundled plugins]], and can be operated within some particular pages
+in the wiki. In addition, some [[modifications|Configuration#global-options]]
+to MediaWiki's interface are applied.
 
-Plugins can be presented in different kinds of interfaces, described below.
+The available functionality can be presented in different kinds of interfaces,
+described below.
+
+## Page/section commands
+
+Each page and section now has specific commands next to the headings:
+
+* A link to scroll to the top of the page (useful when lazily browsing with one
+  hand on the mouse, but also to copy the full url without having to focus the
+  address bar).
+* A link to each section, especially useful to copy the full url with the
+  fragment identifier.
+* Commands to copy ready-to-paste internal links to the clipboard.
+* The top-page commands also include a "WM" link to open Wiki
+  Monkey's [Main WM menu](#main-wm-menu).
+* Other plugins such as the [[server-aided|Bundled-plugins#server-aided]] ones
+  install their own commands.
+
+## Main WM menu
+
+* **about**: allows inspecting the current configuration and executing some
+  maintenance operations.
+* Other plugins such as the [[server-aided|Bundled-plugins#server-aided]] ones
+  install their own management interfaces here.
 
 ## Menu interface
 

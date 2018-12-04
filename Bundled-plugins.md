@@ -30,14 +30,6 @@ ArchWiki-specific plugins:
 * [[Fix external links|Plugin:-ArchWikiFixLinks]]
 * [[Use code templates|Plugin:-ArchWikiNewTemplates]]
 
-## Diff pages
-
-Interface: [[Menu|Usage#menu-interface]]
-
-These plugins base their actions on diff pages.
-
-* [[Save talk|Plugin:-ArchWikiSaveTalk]] (ArchWiki-specific)
-
 ## List pages
 
 Interface: [[Bot|Usage#bot-interface]]
@@ -69,7 +61,6 @@ These plugins just execute generic automatic functions and can be used from
 
 * [[Fix double redirects|Plugin:-FixDoubleRedirects]]
 * [[Update category tree|Plugin:-UpdateCategoryTree]]
-* [[Sort staff contacts|Plugin:-ArchWikiSortContacts]] (ArchWiki-specific)
 
 ## Recent Changes and New Pages
 
@@ -80,3 +71,10 @@ Pages pages.
 
 * [[Recent Changes filter|Plugin:-ArchWikiRCFilter]] (ArchWiki-specific)
 * [[New Pages filter|Plugin:-ArchWikiNPFilter]] (ArchWiki-specific)
+
+## Server-aided
+
+These plugins require the [[Client version]] and may make use of any interface
+type.
+
+* [[Bookmarks|Plugin:-Bookmarks]]
