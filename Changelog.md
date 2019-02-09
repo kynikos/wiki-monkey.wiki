@@ -1,3 +1,6 @@
+### 5.0.1
+* Update server after release of python-apispec 1.0.0.
+
 ### 5.0.0
 This was designed to be a backwards-compatible major release, however the whole
 code has been restructured and rewritten in ES6 (mostly decaffeinated, so it is
