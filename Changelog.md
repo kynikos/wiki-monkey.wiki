@@ -1,3 +1,6 @@
+### 5.0.2
+* Bugfixes.
+
 ### 5.0.1
 * Update server after release of python-apispec 1.0.0.
 
