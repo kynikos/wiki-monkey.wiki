@@ -1,3 +1,6 @@
+### 5.0.3
+* Adapt to MediaWiki 1.33.
+
 ### 5.0.2
 * Bugfixes.
 
