@@ -33,3 +33,41 @@ ArchWiki:Maintainers:
 * `inactive_limit`: `10`
 * `inactive_message`: `"The following Maintainers are currently
   inactive (less than 10 edits in the last 30 days):"`
+
+## Usage
+
+Initialize a list of users in some page like:
+
+```
+<!--START AUTO LIST - DO NOT REMOVE OR MODIFY THIS MARK-->
+* [[User:Someone|Someone]] ([[User talk:Someone|talk]]) - [[Special:EmailUser/Someone]]
+* [[User:SomeoneElse|SomeoneElse]] ([[User talk:SomeoneElse|talk]]) - [[Special:EmailUser/SomeoneElse]]
+* [[User:AnotherGuy|AnotherGuy]] ([[User talk:AnotherGuy|talk]]) - [[Special:EmailUser/AnotherGuy]]
+<!--END AUTO LIST - DO NOT REMOVE OR MODIFY THIS MARK-->
+```
+
+Note the [opening](/kynikos/wiki-monkey/blob/master/src/plugins/ArchWikiSortContacts/Run.js#L21)
+and [ending](/kynikos/wiki-monkey/blob/master/src/plugins/ArchWikiSortContacts/Run.js#L22)
+comments, which must be left exactly like that.
+
+Also note that each user entry must match
+[this regular expression](/kynikos/wiki-monkey/blob/master/src/plugins/ArchWikiSortContacts/Run.js#L24).
+
+Feed your Wiki Monkey a [[custom configuration|Configuration]] object like this:
+
+```
+"ArchWikiSortContacts": {
+  "enabled": true,
+  "special_menu": ["Sort users"],
+  "edit_summary": "automatically sort list according to recent activity",
+  "pages": [{
+    "title": "Page title with the users list",
+    "recent_days": 30,
+    "inactive_limit": 30,
+    "inactive_message": "The following users are currently inactive (less than 30 edits in the last 30 days):"
+  }]
+}
+```
+
+Go to the wiki's **Special:SpecialPages** page and click on the new
+"Sort users" button.

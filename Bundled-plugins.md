@@ -62,6 +62,10 @@ These plugins just execute generic automatic functions and can be used from
 * [[Fix double redirects|Plugin:-FixDoubleRedirects]]
 * [[Update category tree|Plugin:-UpdateCategoryTree]]
 
+ArchWiki-specific plugins:
+
+* [[Sort a list of users|Plugin:-ArchWikiSortContacts]]
+
 ## Recent Changes and New Pages
 
 Interface: [[Filter|Usage#filter-interface]]
