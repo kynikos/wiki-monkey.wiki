@@ -9,11 +9,11 @@ your **User:Example/common.js** page:
 
 For **ArchWiki**:
 
-    mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.1.0/dist/WikiMonkey-ArchWiki.min.js');
+    mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.1.1/dist/WikiMonkey-ArchWiki.min.js');
 
 For **Wikipedia**:
 
-    mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.1.0/dist/WikiMonkey-Wikipedia.min.js');
+    mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.1.1/dist/WikiMonkey-Wikipedia.min.js');
 
 Refresh any wiki page and Wiki Monkey will start working with the default
 [[configuration]].
@@ -22,13 +22,13 @@ The example scripts above use [githack.com](https://raw.githack.com/), but you
 can use [rawgit.com](https://rawgit.com/) as an equivalent alternative, for
 example:
 
-    mw.loader.load('https://cdn.rawgit.com/kynikos/wiki-monkey/v5.1.0/dist/WikiMonkey-ArchWiki.min.js');
+    mw.loader.load('https://cdn.rawgit.com/kynikos/wiki-monkey/v5.1.1/dist/WikiMonkey-ArchWiki.min.js');
 
 The `*.min.js` scripts are minified versions recommended for most users.
 If you want to install the "human-readable" bundle, perhaps for debugging
 purposes, just remove `.min` from the script's extension, for example:
 
-    mw.loader.load('https://cdn.rawgit.com/kynikos/wiki-monkey/v5.1.0/dist/WikiMonkey-ArchWiki.js');
+    mw.loader.load('https://cdn.rawgit.com/kynikos/wiki-monkey/v5.1.1/dist/WikiMonkey-ArchWiki.js');
 
 In case you were wondering, `mw.loader.load()` properly makes use of the
 browser's cache, it will not download the script at every page request.

@@ -73,7 +73,7 @@ wikiMonkeyConfig = {
               plugin_option1: value},
     PluginB: {enabled: false}
 }
-mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.1.0/dist/WikiMonkey-ArchWiki.min.js');
+mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.1.1/dist/WikiMonkey-ArchWiki.min.js');
 ```
 
 ## Global options
