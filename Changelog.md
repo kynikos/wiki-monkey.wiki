@@ -1,3 +1,8 @@
+### 5.1.0
+* Reorganized the build process with Webpack, also almost halving the minified
+  bundle size.
+* Rewritten the FixLinkFragments plugin also to fix a bug.
+
 ### 5.0.4
 * Further adapt to MediaWiki 1.33.
 
