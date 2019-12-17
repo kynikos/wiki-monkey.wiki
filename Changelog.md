@@ -1,3 +1,6 @@
+### 5.1.2
+* Bugfixes
+
 ### 5.1.1
 * Further adapt to MediaWiki 1.33
   Auto-upgrade may be broken, a manual upgrade may be required.
