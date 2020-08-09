@@ -82,3 +82,7 @@ These plugins require the [[Client version]] and may make use of any interface
 type.
 
 * [[Bookmarks|Plugin:-Bookmarks]]
+
+## Miscellaneous
+
+* [[Watchlist|Plugin:-Watchlist]]
