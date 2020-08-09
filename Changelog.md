@@ -1,3 +1,6 @@
+### 5.2.1
+* Bugfix
+
 ### 5.2.0
 * Display an indicator that counts the number of unread watchlist pages
 ([[Watchlist|Plugin:-Watchlist]] plugin)
