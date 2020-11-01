@@ -128,7 +128,7 @@ Users who installed the AUR or the PyPI package, and are also running a
 systemd Linux distribution, will be able to start the Wiki Monkey server as a
 *user* service, for example:
 
-    $ systemctl --user enable --now wiki-monkey.service
+    $ systemctl --user enable --now wiki_monkey.service
 
 Even if it is likely obvious to the majority of readers, it may still be
 worth reminding that that command must be run as a regular user, *not* as root.
@@ -137,7 +137,7 @@ If you are using configuration [presets](#preset-configurations), you need to
 instead instantiate the `wiki-monkey@.service` template with the name of the
 preset, for example:
 
-    $ systemctl --user enable --now wiki-monkey@archwiki.service
+    $ systemctl --user enable --now wiki_monkey@archwiki.service
 
 Users who cannot or do not want to use a systemd service can run the server
 directly from the command line:
