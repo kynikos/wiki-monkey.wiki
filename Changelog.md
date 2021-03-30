@@ -1,3 +1,6 @@
+### 5.2.3
+* Bugfix
+
 ### 5.2.2
 * UI improvements
 
