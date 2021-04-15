@@ -1,3 +1,7 @@
+### 5.3.0
+* The ArchWikiFixHeadings plugin now also corrects white space around section
+  headings
+
 ### 5.2.3
 * Bugfix
 
