@@ -1,3 +1,6 @@
+### 5.3.2
+* Bugfix
+
 ### 5.3.1
 * Updated internationalization
 * Bugfixes
