@@ -1,3 +1,6 @@
+### 5.3.4
+* Section commands now appear also where edit links are not rendered natively
+
 ### 5.3.3
 * Updated internationalization
 * Bugfixes
