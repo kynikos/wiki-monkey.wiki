@@ -1,3 +1,8 @@
+### 5.4.0
+* Added support for conversion of plain links to interlanguage Wikipedia
+  interwiki links
+* Updated internationalization
+
 ### 5.3.4
 * Section commands now appear also where edit links are not rendered natively
 

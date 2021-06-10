@@ -168,7 +168,7 @@ For a more failsafe approach it is possible to default to starting the
 [[Standalone version]] if the server is temporarily unavailable, for example:
 
     $.getScript('https://localhost:13502/WikiMonkey-ArchWiki.min.js').fail(function() {
-      mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.3.4/dist/WikiMonkey-ArchWiki.min.js');
+      mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.4.0/dist/WikiMonkey-ArchWiki.min.js');
     });
 
 Or (`$.getScript()` does not use the browser's cache):
@@ -178,7 +178,7 @@ Or (`$.getScript()` does not use the browser's cache):
       cache: true,
       url: 'https://localhost:13502/WikiMonkey-ArchWiki.min.js',
     }).fail(function() {
-      mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.3.4/dist/WikiMonkey-ArchWiki.min.js');
+      mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.4.0/dist/WikiMonkey-ArchWiki.min.js');
     });
 
 The `*.min.js` scripts are minified versions recommended for most users.
