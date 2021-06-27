@@ -84,6 +84,8 @@ In order to prevent malicious usage of the bot, and to allow you the time to
 check the edits, a delay of 30 seconds is added every time the bot makes a
 change to a page. This delay is reduced to 3 seconds for authorized bots.
 
+Edits performed through the Bot interface will be tagged as `wiki-monkey`.
+
 **Warning: A bot is not a "fire-and-forget" tool, you should always make sure
 to keep an eye on what it is doing, since the plugin it is using may not take
 into consideration particular cases that should be exempted or treated in a

@@ -1,3 +1,11 @@
+### 5.5.0
+* Edits made through the bot interface are now tagged as 'wiki-monkey'
+* The server is now run on [Gunicorn](https://gunicorn.org/) if installed in the
+  system
+* A new `proxy_url` [[server configuration|Client version#server-configuration]]
+  option allows instructing the clients where they are supposed to contact the
+  server back
+
 ### 5.4.0
 * Added support for conversion of plain links to interlanguage Wikipedia
   interwiki links
