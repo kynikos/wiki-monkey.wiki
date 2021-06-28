@@ -78,8 +78,8 @@ Pages pages.
 
 ## Server-aided
 
-These plugins require the [[Client version]] and may make use of any interface
-type.
+These plugins require the [[Server/Client version|Server-Client version]] and
+may make use of any interface type.
 
 * [[Bookmarks|Plugin:-Bookmarks]]
 

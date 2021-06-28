@@ -1,5 +1,6 @@
-This plugin is only available in the [[Client version]], i.e. it requires the
-database server component to be running.
+This plugin is only available in the
+[[Server/Client version|Server-Client version]], i.e. it requires the database
+server component to be running.
 
 The Bookmarks plugin allows saving bookmarks for each page and section,
 together with a short due-action tag, a due date and user notes.

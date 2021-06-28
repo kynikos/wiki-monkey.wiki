@@ -1,8 +1,12 @@
 ### 5.5.0
 * Edits made through the bot interface are now tagged as 'wiki-monkey'
 * The server is now run on [Gunicorn](https://gunicorn.org/) if installed in the
-  system
-* A new `proxy_url` [[server configuration|Client version#server-configuration]]
+  system; a new `workers`
+  [[server configuration|Server-Client version#server-configuration]] option
+  lets setting the number of worker processes, and with
+  `force_development_server` it is possible to force the Flask development
+  server even if Gunicorn is installed
+* A new `proxy_url` [[server configuration|Server-Client version#server-configuration]]
   option allows instructing the clients where they are supposed to contact the
   server back
 
@@ -85,7 +89,7 @@ not taking advantage of all the ES6 features yet, especially the plugins).
 * Each page and section has commands to copy ready-to-paste internal links to
   the clipboard.
 * The application can be used with a dedicated database server that offers
-  advanced functionality, see [[Client version]].
+  advanced functionality, see [[Server/Client version|Server-Client version]].
 * The main functionality currently available with the server component is a
   system to save [[bookmarks|Plugin:-Bookmarks]] to pages and sections, with
   the ability to write notes and schedule due dates.

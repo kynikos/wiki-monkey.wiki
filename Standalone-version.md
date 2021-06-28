@@ -1,6 +1,7 @@
 The standalone version of Wiki Monkey is run as a simple user script initially
-downloaded from an external server. Compared to the [[Client version]] it has
-limited functionality but does not require a database server.
+downloaded from an external server. Compared to the
+[[Server/Client version|Server-Client version]] it has limited functionality but
+does not require a database server.
 
 ## Installation
 

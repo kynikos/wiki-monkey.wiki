@@ -5,7 +5,7 @@ functionality.
 
 Wiki Monkey can be used in two ways:
 
-* a server-aided [[Client version]];
+* a [[Server/Client version|Server-Client version]];
 * the traditional [[Standalone version]].
 
 ## Usage

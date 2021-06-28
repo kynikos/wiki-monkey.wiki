@@ -16,20 +16,21 @@ These are the configuration values hard-coded in the application.
 
 ## From server
 
-If using the [[Client version]], the next location where configuration values
-are sourced is a JSON file whose path is specified by the `--client-conf`
-(command line) or `client_conf` (server configuration file) options in the
-[[server configuration|Client version#server-configuration]].
+If using the [[Server/Client version|Server-Client version]], the next location
+where configuration values are sourced is a JSON file whose path is specified by
+the `--client-conf` (command line) or `client_conf` (server configuration file)
+options in the
+[[server configuration|Server-Client version#server-configuration]].
 
 The structure of the JSON file is the same as that required by the
 [localStorage](#localstorage) source.
 
 ## localStorage
 
-Both the [[Client version]] and the [[Standalone version]] at this stage can
-source configuration values from an optional JSON object stored in the
-browser's *localStorage*. A JSON file can be imported from the **about** tab
-of the [[Main WM menu|Usage#main-wm-menu]].
+Both the [[Server/Client version|Server-Client version]] and the
+[[Standalone version]] at this stage can source configuration values from an
+optional JSON object stored in the browser's *localStorage*. A JSON file can be
+imported from the **about** tab of the [[Main WM menu|Usage#main-wm-menu]].
 
 The JSON file must be structured as an object whose root keys are either
 `#default` or a wiki User name. Each of these keys maps to a configuration
@@ -56,9 +57,10 @@ For example:
 
 ## User script
 
-Both the [[Client version]] and the [[Standalone version]] finally look for an
-optional `wikiMonkeyConfig` object which must be defined **before** the
-`mw.loader.load()` line in your *User:Example/common.js* page.
+Both the [[Server/Client version|Server-Client version]] and the
+[[Standalone version]] finally look for an optional `wikiMonkeyConfig` object
+which must be defined **before** the `mw.loader.load()` line in your
+*User:Example/common.js* page.
 
 The configuration object's key-value pairs are either global configuration
 options, or a plugin name and its specific configuration keys.
@@ -101,8 +103,9 @@ mw.loader.load('https://rawcdn.githack.com/kynikos/wiki-monkey/v5.5.0/dist/WikiM
 * `update_check_wdays`: `[6]`
   This array defines what day(s) of the week Wiki Monkey should check for the
   release of a new version (0-Sunday to 6-Saturday).
-  See [[Client version#updates]] and [[Standalone version#updates]] for more
-  information on version update automation.
+  See [[Server/Client version#updates|Server-Client version#updates]] and
+  [[Standalone version#updates]] for more information on version update
+  automation.
 * `update_check_branch`: `master`
   The name of the branch in the upstream repository where to read the latest
   version number (do not change this value unless you know what you are doing).

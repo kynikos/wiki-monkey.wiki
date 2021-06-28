@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Client version]]
+* [[Server/Client version|Server-Client version]]
 * [[Standalone version]]
 * [[Usage]]
 * [[Bundled plugins]]

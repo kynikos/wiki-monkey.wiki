@@ -19,6 +19,13 @@ directly from within their local directories.
 If you feel like maintaining a package for another Linux distribution, please
 just ask for help and you will receive plenty.
 
+By default Wiki Monkey is served with [Flask](https://pypi.org/project/Flask/)'s
+development server, however in production environments it is recommended to
+install [Gunicorn](https://pypi.org/project/gunicorn/), which for example is
+provided by [gunicorn](https://www.archlinux.org/packages/community/any/gunicorn/)
+in Arch Linux. If Gunicorn is installed, Wiki Monkey will use it automatically
+in place of Flask's server.
+
 ## Server certificate generation
 
 The Wiki Monkey client requires to be served over HTTPS, i.e. the server
@@ -42,8 +49,8 @@ this and print the values to be easily copied and pasted.
 When [executing the client](#client-initial-execution) for the first time, it
 will also be necessary to manually store the certificate in the browser.
 
-Technically it is possible to have the server automatically generate an ad-hoc
-certificate every time it is started (requires
+If using Flask's development server, it is possible to have the server
+automatically generate an ad-hoc certificate every time it is started (requires
 [PyOpenSSL](https://pypi.org/project/pyOpenSSL/) to be installed, which for
 example is provided by
 [python-pyopenssl](https://www.archlinux.org/packages/extra/any/python-pyopenssl/)
@@ -77,12 +84,14 @@ the configuration file:
 * `origins`: a space-separated list of origins to allow requests from; if not
   provided, all origins will be allowed; for example:
   `https://en.wikipedia.org https://it.wikipedia.org`.
-* `ssl_cert`: optional path to an SSL certificate file; if not provided, an
-  ad-hoc certificate will be created, see
+* `ssl_cert`: path to the SSL certificate file, see
   [Server certificate generation](#server-certificate-generation).
-* `ssl_key`: optional path to an SSL key file; if not provided, an ad-hoc
-  certificate will be created, see
+* `ssl_key`: path to the SSL key file, see
   [Server certificate generation](#server-certificate-generation).
+* `workers`: the number of Gunicorn server worker processes (default: `1`);
+  this option is ignored if using the Flask development server
+* `force_development_server`: force the Flask development server even if
+  Gunicorn is installed
 * `db_path`: the path to the SQLite database file (default:
   `/home/dario/.local/share/wiki-monkey/db.sqlite`).
 * `user_script_dir`: the path to the directory containing the user-scripts
