@@ -1,3 +1,6 @@
+### 5.5.1
+* Extended support for ArchWiki's url path configuration
+
 ### 5.5.0
 * Edits made through the bot interface are now tagged as 'wiki-monkey'
 * The server is now run on [Gunicorn](https://gunicorn.org/) if installed in the
