@@ -1,3 +1,6 @@
+### 5.5.2
+* Bugfix
+
 ### 5.5.1
 * Extended support for ArchWiki's url path configuration
 
