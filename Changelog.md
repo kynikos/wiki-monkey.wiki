@@ -1,3 +1,8 @@
+### 5.5.3
+* The watchlist unread counter was moved out of the user menu, into the page
+  commands at the top of each page
+* Bugfixes
+
 ### 5.5.2
 * Bugfix
 
